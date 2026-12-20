@@ -1,0 +1,913 @@
+[
+  {
+    "folder": "Li",
+    "element": "Li",
+    "hzdr_structure": "bcc",
+    "hzdr_a_A": 3.4872778198507697,
+    "hzdr_c_A": null,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-913",
+      "sg": 229,
+      "a": 3.42681761284579,
+      "c": 3.42681761284579,
+      "natoms": 1,
+      "ef": 1.55252,
+      "optb88vdw_bandgap": 0.05,
+      "magmom": 0.0
+    },
+    "n_candidates": 12
+  },
+  {
+    "folder": "Be",
+    "element": "Be",
+    "hzdr_structure": "hcp",
+    "hzdr_a_A": 2.26487846266484,
+    "hzdr_c_A": 3.58782148992234,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-834",
+      "sg": 194,
+      "a": 2.2648748806088195,
+      "c": 3.5659473620336004,
+      "natoms": 2,
+      "ef": 0.0,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 5
+  },
+  {
+    "folder": "Na",
+    "element": "Na",
+    "hzdr_structure": "bcc",
+    "hzdr_a_A": 4.22283414300594,
+    "hzdr_c_A": null,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-25140",
+      "sg": 229,
+      "a": 4.1757542092483435,
+      "c": 4.1757542092483435,
+      "natoms": 1,
+      "ef": 0.00163,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 11
+  },
+  {
+    "folder": "Mg",
+    "element": "Mg",
+    "hzdr_structure": "hcp",
+    "hzdr_a_A": 3.2068138980721796,
+    "hzdr_c_A": 5.2071037552855195,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-919",
+      "sg": 194,
+      "a": 3.178979991486494,
+      "c": 5.170759814612112,
+      "natoms": 2,
+      "ef": 1e-05,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 8
+  },
+  {
+    "folder": "Al",
+    "element": "Al",
+    "hzdr_structure": "fcc",
+    "hzdr_a_A": 4.04820566340795,
+    "hzdr_c_A": null,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-14615",
+      "sg": 225,
+      "a": 4.067410897864691,
+      "c": 4.067410897864691,
+      "natoms": 1,
+      "ef": -0.0,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 4
+  },
+  {
+    "folder": "K",
+    "element": "K",
+    "hzdr_structure": "bcc",
+    "hzdr_a_A": 5.312939197466119,
+    "hzdr_c_A": null,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-14800",
+      "sg": 229,
+      "a": 5.192759649318823,
+      "c": 5.192759649318823,
+      "natoms": 1,
+      "ef": 0.00024,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 9
+  },
+  {
+    "folder": "Ca",
+    "element": "Ca",
+    "hzdr_structure": "fcc",
+    "hzdr_a_A": 5.57223603080859,
+    "hzdr_c_A": null,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-14729",
+      "sg": 225,
+      "a": 5.456739949102784,
+      "c": 5.456739949102784,
+      "natoms": 1,
+      "ef": 0.0,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 13
+  },
+  {
+    "folder": "Sc",
+    "element": "Sc",
+    "hzdr_structure": "hcp",
+    "hzdr_a_A": 3.30735756814375,
+    "hzdr_c_A": 5.27060502059388,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-996",
+      "sg": 194,
+      "a": 3.2914011585154754,
+      "c": 5.101642640507763,
+      "natoms": 2,
+      "ef": -0.0,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 13
+  },
+  {
+    "folder": "Ti",
+    "element": "Ti",
+    "hzdr_structure": "hcp",
+    "hzdr_a_A": 2.94751706472971,
+    "hzdr_c_A": 4.67792654438252,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-25181",
+      "sg": 194,
+      "a": 2.920565035392336,
+      "c": 4.62541197289882,
+      "natoms": 2,
+      "ef": 0.00939,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 8
+  },
+  {
+    "folder": "V",
+    "element": "V",
+    "hzdr_structure": "bcc",
+    "hzdr_a_A": 3.0216018742561297,
+    "hzdr_c_A": null,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-1041",
+      "sg": 229,
+      "a": 2.98856644091717,
+      "c": 2.98856644091717,
+      "natoms": 1,
+      "ef": 0.0,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 5
+  },
+  {
+    "folder": "Cr",
+    "element": "Cr",
+    "hzdr_structure": "bcc",
+    "hzdr_a_A": 2.87872402731232,
+    "hzdr_c_A": null,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-78338",
+      "sg": 229,
+      "a": 2.8403287269659185,
+      "c": 2.8403287269659185,
+      "natoms": 1,
+      "ef": -3e-05,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 10
+  },
+  {
+    "folder": "Mn",
+    "element": "Mn",
+    "hzdr_structure": "scu",
+    "hzdr_a_A": 3.67778161577585,
+    "hzdr_c_A": null,
+    "spin_polarized": true,
+    "note": "no JARVIS entry with HZDR structure scu",
+    "choice": {
+      "jid": "JVASP-16080",
+      "sg": 225,
+      "a": 3.499148488794006,
+      "c": 3.499148488794006,
+      "natoms": 1,
+      "ef": 0.07558,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 6
+  },
+  {
+    "folder": "Fe",
+    "element": "Fe",
+    "hzdr_structure": "bcc",
+    "hzdr_a_A": 2.8575569388762,
+    "hzdr_c_A": null,
+    "spin_polarized": true,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-14619",
+      "sg": 229,
+      "a": 2.8253153965809097,
+      "c": 2.8253153965809097,
+      "natoms": 1,
+      "ef": 0.00854,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 2.172
+    },
+    "n_candidates": 10
+  },
+  {
+    "folder": "Co_hcp",
+    "element": "Co",
+    "hzdr_structure": "hcp",
+    "hzdr_a_A": 2.50300820757119,
+    "hzdr_c_A": 4.0640809797350395,
+    "spin_polarized": true,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-78763",
+      "sg": 194,
+      "a": 2.488101116055452,
+      "c": 4.020341814025964,
+      "natoms": 2,
+      "ef": 0.00089,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 3.144
+    },
+    "n_candidates": 5
+  },
+  {
+    "folder": "Co_fcc",
+    "element": "Co",
+    "hzdr_structure": "fcc",
+    "hzdr_a_A": 3.4608189593056196,
+    "hzdr_c_A": null,
+    "spin_polarized": true,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-25120",
+      "sg": 225,
+      "a": 3.512149278932996,
+      "c": 3.512149278932996,
+      "natoms": 1,
+      "ef": 0.02093,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 1.612
+    },
+    "n_candidates": 5
+  },
+  {
+    "folder": "Ni",
+    "element": "Ni",
+    "hzdr_structure": "fcc",
+    "hzdr_a_A": 3.51902845250495,
+    "hzdr_c_A": null,
+    "spin_polarized": true,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-14630",
+      "sg": 225,
+      "a": 3.5120185200854848,
+      "c": 3.5120185200854848,
+      "natoms": 1,
+      "ef": 0.0,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.597
+    },
+    "n_candidates": 6
+  },
+  {
+    "folder": "Cu",
+    "element": "Cu",
+    "hzdr_structure": "fcc",
+    "hzdr_a_A": 3.60898857835846,
+    "hzdr_c_A": null,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-867",
+      "sg": 225,
+      "a": 3.6262079862218974,
+      "c": 3.6262079862218974,
+      "natoms": 1,
+      "ef": 0.0,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 7
+  },
+  {
+    "folder": "Zn",
+    "element": "Zn",
+    "hzdr_structure": "hcp",
+    "hzdr_a_A": 2.6617613708420897,
+    "hzdr_c_A": 4.99014109881529,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-1056",
+      "sg": 194,
+      "a": 2.629298606559406,
+      "c": 5.206267985347929,
+      "natoms": 2,
+      "ef": 0.0,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 2
+  },
+  {
+    "folder": "Rb",
+    "element": "Rb",
+    "hzdr_structure": "bcc",
+    "hzdr_a_A": 5.699238561425309,
+    "hzdr_c_A": null,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-25296",
+      "sg": 229,
+      "a": 5.546320809007898,
+      "c": 5.546320809007898,
+      "natoms": 1,
+      "ef": 0.00075,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 14
+  },
+  {
+    "folder": "Sr",
+    "element": "Sr",
+    "hzdr_structure": "fcc",
+    "hzdr_a_A": 6.085537925384499,
+    "hzdr_c_A": null,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-21208",
+      "sg": 225,
+      "a": 5.948703096453362,
+      "c": 5.948703096453362,
+      "natoms": 1,
+      "ef": 0.0,
+      "optb88vdw_bandgap": 0.079,
+      "magmom": 0.0
+    },
+    "n_candidates": 12
+  },
+  {
+    "folder": "Y",
+    "element": "Y",
+    "hzdr_structure": "hcp",
+    "hzdr_a_A": 3.6460309831216695,
+    "hzdr_c_A": 5.7309891940794895,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-14598",
+      "sg": 194,
+      "a": 3.6243456540369623,
+      "c": 5.643741456307844,
+      "natoms": 2,
+      "ef": 1e-05,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 5
+  },
+  {
+    "folder": "Zr",
+    "element": "Zr",
+    "hzdr_structure": "hcp",
+    "hzdr_a_A": 3.2279809865082996,
+    "hzdr_c_A": 5.14360248997716,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-14612",
+      "sg": 194,
+      "a": 3.219617811130556,
+      "c": 5.180546391982284,
+      "natoms": 2,
+      "ef": 0.0,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 7
+  },
+  {
+    "folder": "Nb",
+    "element": "Nb",
+    "hzdr_structure": "bcc",
+    "hzdr_a_A": 3.3020657960347197,
+    "hzdr_c_A": null,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-14818",
+      "sg": 229,
+      "a": 3.3190588721319476,
+      "c": 3.3190588721319476,
+      "natoms": 1,
+      "ef": 0.0,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 4
+  },
+  {
+    "folder": "Mo",
+    "element": "Mo",
+    "hzdr_structure": "bcc",
+    "hzdr_a_A": 3.1486044048728496,
+    "hzdr_c_A": null,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-925",
+      "sg": 229,
+      "a": 3.1624204969368646,
+      "c": 3.1624204969368646,
+      "natoms": 1,
+      "ef": -0.0,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 6
+  },
+  {
+    "folder": "Ru",
+    "element": "Ru",
+    "hzdr_structure": "hcp",
+    "hzdr_a_A": 2.70409554771433,
+    "hzdr_c_A": 4.281043636205269,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-14664",
+      "sg": 194,
+      "a": 2.7250726266504466,
+      "c": 4.297347022717575,
+      "natoms": 2,
+      "ef": 0.0,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 5
+  },
+  {
+    "folder": "Ag",
+    "element": "Ag",
+    "hzdr_structure": "fcc",
+    "hzdr_a_A": 4.085248068171159,
+    "hzdr_c_A": null,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-14606",
+      "sg": 225,
+      "a": 4.124011679797868,
+      "c": 4.124011679797868,
+      "natoms": 1,
+      "ef": 0.0,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 7
+  },
+  {
+    "folder": "Cd",
+    "element": "Cd",
+    "hzdr_structure": "hcp",
+    "hzdr_a_A": 2.97926769738389,
+    "hzdr_c_A": 5.6145702076808295,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-14832",
+      "sg": 194,
+      "a": 3.0206032266592713,
+      "c": 5.73145157150186,
+      "natoms": 2,
+      "ef": 0.0,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 2
+  },
+  {
+    "folder": "La",
+    "element": "La",
+    "hzdr_structure": "fcc",
+    "hzdr_a_A": 5.30235565324806,
+    "hzdr_c_A": null,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-25052",
+      "sg": 225,
+      "a": 5.241991889063318,
+      "c": 5.241991889063318,
+      "natoms": 1,
+      "ef": 0.00253,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 4
+  },
+  {
+    "folder": "Cs",
+    "element": "Cs",
+    "hzdr_structure": "bcc",
+    "hzdr_a_A": 6.043203748512259,
+    "hzdr_c_A": null,
+    "spin_polarized": false,
+    "note": "no JARVIS entry with HZDR structure bcc",
+    "choice": null,
+    "n_candidates": 0
+  },
+  {
+    "folder": "Ba",
+    "element": "Ba",
+    "hzdr_structure": "bcc",
+    "hzdr_a_A": 5.02189173146947,
+    "hzdr_c_A": null,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-14604",
+      "sg": 229,
+      "a": 4.915718035627633,
+      "c": 4.915718035627633,
+      "natoms": 1,
+      "ef": 0.0,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 13
+  },
+  {
+    "folder": "Ta",
+    "element": "Ta",
+    "hzdr_structure": "bcc",
+    "hzdr_a_A": 3.3020657960347197,
+    "hzdr_c_A": null,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-14750",
+      "sg": 229,
+      "a": 3.3116629686520773,
+      "c": 3.3116629686520773,
+      "natoms": 1,
+      "ef": 0.0,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 5
+  },
+  {
+    "folder": "W",
+    "element": "W",
+    "hzdr_structure": "bcc",
+    "hzdr_a_A": 3.16447972119994,
+    "hzdr_c_A": null,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-1044",
+      "sg": 229,
+      "a": 3.185033978186152,
+      "c": 3.185033978186152,
+      "natoms": 1,
+      "ef": -0.0,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 8
+  },
+  {
+    "folder": "Au",
+    "element": "Au",
+    "hzdr_structure": "fcc",
+    "hzdr_a_A": 4.07995629606213,
+    "hzdr_c_A": null,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-825",
+      "sg": 225,
+      "a": 4.1528874579976955,
+      "c": 4.1528874579976955,
+      "natoms": 1,
+      "ef": 0.0,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 2
+  },
+  {
+    "folder": "In_fcc",
+    "element": "In",
+    "hzdr_structure": "fcc",
+    "hzdr_a_A": 4.736136037581849,
+    "hzdr_c_A": null,
+    "spin_polarized": false,
+    "note": "no JARVIS entry with HZDR structure fcc",
+    "choice": {
+      "jid": "JVASP-25375",
+      "sg": 194,
+      "a": 3.3996699884266577,
+      "c": 5.550452545699977,
+      "natoms": 2,
+      "ef": 0.00436,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 4
+  },
+  {
+    "folder": "In_tet",
+    "element": "In",
+    "hzdr_structure": "A6",
+    "hzdr_a_A": 4.556215785874829,
+    "hzdr_c_A": 4.93193160561596,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-898",
+      "sg": 139,
+      "a": 3.2946726335372487,
+      "c": 5.070240632504447,
+      "natoms": 1,
+      "ef": 0.0,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 4
+  },
+  {
+    "folder": "Ir",
+    "element": "Ir",
+    "hzdr_structure": "fcc",
+    "hzdr_a_A": 3.8365347790467497,
+    "hzdr_c_A": null,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-901",
+      "sg": 225,
+      "a": 3.8835247909502666,
+      "c": 3.8835247909502666,
+      "natoms": 1,
+      "ef": 0.0,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 2
+  },
+  {
+    "folder": "Pb",
+    "element": "Pb",
+    "hzdr_structure": "fcc",
+    "hzdr_a_A": 4.94780692194305,
+    "hzdr_c_A": null,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-17723",
+      "sg": 225,
+      "a": 5.013015549294213,
+      "c": 5.013015549294213,
+      "natoms": 1,
+      "ef": 0.0,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 6
+  },
+  {
+    "folder": "Pd",
+    "element": "Pd",
+    "hzdr_structure": "fcc",
+    "hzdr_a_A": 3.8894525001370495,
+    "hzdr_c_A": null,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-78335",
+      "sg": 225,
+      "a": 3.9378538498437057,
+      "c": 3.9378538498437057,
+      "natoms": 1,
+      "ef": -1e-05,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 3
+  },
+  {
+    "folder": "Pt",
+    "element": "Pt",
+    "hzdr_structure": "fcc",
+    "hzdr_a_A": 3.920038942927243,
+    "hzdr_c_A": null,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-14607",
+      "sg": 225,
+      "a": 3.976771263932086,
+      "c": 3.976771263932086,
+      "natoms": 1,
+      "ef": -0.0,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 2
+  },
+  {
+    "folder": "Rh",
+    "element": "Rh",
+    "hzdr_structure": "fcc",
+    "hzdr_a_A": 3.80478414639257,
+    "hzdr_c_A": null,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-14817",
+      "sg": 225,
+      "a": 3.8321730564879615,
+      "c": 3.8321730564879615,
+      "natoms": 1,
+      "ef": 0.0,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 2
+  },
+  {
+    "folder": "Tc_fcc",
+    "element": "Tc",
+    "hzdr_structure": "fcc",
+    "hzdr_a_A": 3.8100759185016,
+    "hzdr_c_A": null,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-25348",
+      "sg": 225,
+      "a": 3.874461482624224,
+      "c": 3.874461482624224,
+      "natoms": 1,
+      "ef": 0.07232,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 5
+  },
+  {
+    "folder": "Tc_hcp",
+    "element": "Tc",
+    "hzdr_structure": "hcp",
+    "hzdr_a_A": 2.73584618036851,
+    "hzdr_c_A": 4.386879078385869,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-1020",
+      "sg": 194,
+      "a": 2.7567251258298544,
+      "c": 4.399533905791056,
+      "natoms": 2,
+      "ef": 1e-05,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 5
+  },
+  {
+    "folder": "Hf",
+    "element": "Hf",
+    "hzdr_structure": "hcp",
+    "hzdr_a_A": 3.1962303538541197,
+    "hzdr_c_A": 5.05893413623268,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-14590",
+      "sg": 194,
+      "a": 3.1800823504319986,
+      "c": 5.033397989344594,
+      "natoms": 2,
+      "ef": 0.0,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 7
+  },
+  {
+    "folder": "Os",
+    "element": "Os",
+    "hzdr_structure": "hcp",
+    "hzdr_a_A": 3.6460309831216695,
+    "hzdr_c_A": 5.7309891940794895,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-952",
+      "sg": 194,
+      "a": 2.768176112888588,
+      "c": 4.367961559926706,
+      "natoms": 2,
+      "ef": 0.0,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 4
+  },
+  {
+    "folder": "Re",
+    "element": "Re",
+    "hzdr_structure": "hcp",
+    "hzdr_a_A": 3.6460309831216695,
+    "hzdr_c_A": 5.7309891940794895,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-981",
+      "sg": 194,
+      "a": 2.787252369778499,
+      "c": 4.489012180073273,
+      "natoms": 2,
+      "ef": 1e-05,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 4
+  },
+  {
+    "folder": "Sn",
+    "element": "Sn",
+    "hzdr_structure": "A5",
+    "hzdr_a_A": 5.831056604661247,
+    "hzdr_c_A": 3.1810429679012038,
+    "spin_polarized": false,
+    "note": "",
+    "choice": {
+      "jid": "JVASP-14823",
+      "sg": 141,
+      "a": 5.954886482774858,
+      "c": 3.222023542439283,
+      "natoms": 2,
+      "ef": 0.02319,
+      "optb88vdw_bandgap": 0.0,
+      "magmom": 0.0
+    },
+    "n_candidates": 10
+  }
+]

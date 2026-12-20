@@ -1,0 +1,131 @@
+folder,spin,hzdr_band,jarvis_band,status,hzdr_type,jarvis_type,type_match,jarvis_type_rule,electrons,area_A2,n_occ_regions,n_empty_regions,dos_states_eV_cell,vF_mean_au,jarvis_vF_range_au,hzdr_vF_range,n_dhva_orbits
+Li,,1,2,matched,electron,electron,True,topology,0.9966,16.529,1,1,0.4712,0.396,0.241-0.460,,3
+Be,,2,4,matched,hole,hole,True,topology,1.971,4.126,1,6,0.075,0.52,0.100-0.708,,3
+Be,,3,5,matched,electron,electron,True,topology,0.0304,3.395,2,1,0.05,0.615,0.416-0.811,,4
+Na,,1,4,matched,electron,electron,True,topology,0.9975,10.933,1,1,0.4697,0.475,0.463-0.480,,3
+Mg,,1,7,matched,electron,hole,False,topology,1.9992,0.113,1,2,0.0088,0.336,0.146-0.421,,2
+Mg,,2,8,matched,hole,hole,True,dArea/dE,1.8425,7.584,1,1,0.4184,0.501,0.136-0.720,,9
+Mg,,3,9,matched,electron,electron,True,topology,0.1452,6.791,6,1,0.3873,0.512,0.115-0.790,,11
+Mg,,4,10,matched,electron,electron,True,topology,0.0119,0.968,3,1,0.0505,0.514,0.236-0.700,,7
+Al,,2,2,matched,hole,hole,True,topology,0.977,24.878,1,1,0.3181,0.758,0.310-0.854,,5
+Al,,3,3,matched,electron,electron,True,topology,0.0249,4.75,12,1,0.0995,0.496,0.078-0.745,,7
+K,,1,5,matched,electron,electron,True,topology,0.9924,7.059,1,1,0.7789,0.356,0.339-0.383,,3
+Ca,,1,5,matched,electron,hole,False,topology,1.9469,3.372,1,6,0.9036,0.099,0.025-0.150,,4
+Ca,,2,6,matched,electron,electron,True,topology,0.0657,4.863,4,1,1.0522,0.115,0.040-0.154,,8
+Sc,,3,11,matched,hole,electron,False,dArea/dE,1.2582,9.434,1,1,1.8386,0.14,0.060-0.171,,3
+Sc,,4,12,matched,hole,electron,False,dArea/dE,0.6589,7.801,1,1,1.9625,0.109,0.051-0.140,,4
+Ti,,3,9,matched,hole,hole,True,dArea/dE,1.9355,2.025,1,1,0.2364,0.205,0.057-0.265,,3
+Ti,,4,10,matched,hole,hole,True,dArea/dE,1.8224,3.955,1,1,0.4746,0.165,0.069-0.203,,4
+Ti,,5,11,matched,electron,electron,True,topology,0.1349,4.327,2,1,0.8598,0.103,0.049-0.161,,4
+Ti,,6,12,matched,electron,electron,True,topology,0.0619,2.469,2,1,0.3822,0.131,0.054-0.173,,3
+V,,2,5,matched,hole,hole,True,topology,1.916,5.765,1,1,0.3246,0.144,0.096-0.304,,6
+V,,3,6,matched,hole,hole,True,dArea/dE,1.115,38.769,1,7,1.4516,0.232,0.053-0.379,,19
+Cr,,3,6,matched,electron,hole,False,topology,1.8172,13.54,1,7,0.2396,0.368,0.179-0.430,,10
+Cr,,4,7,matched,electron,electron,True,topology,0.1741,12.308,1,1,0.4253,0.194,0.114-0.282,,10
+Cr,,,8,JARVIS only,,electron,,topology,0.0051,1.315,6,1,0.0443,0.193,0.148-0.239,,5
+Fe,down,3,6,matched,electron,hole,False,topology,0.8901,14.232,1,7,0.1663,0.277,0.120-0.355,0.07 - 0.34,9
+Fe,down,4,7,matched,electron,electron,True,topology,0.0233,4.706,7,1,0.1006,0.151,0.093-0.234,0.07 - 0.34,8
+Fe,up,,6,JARVIS only,,hole,,topology,0.9993,0.284,1,1,0.0084,0.108,0.082-0.127,,3
+Fe,up,,7,JARVIS only,,hole,,topology,0.9983,0.667,1,1,0.0218,0.097,0.071-0.116,,5
+Fe,up,5,8,matched,electron,hole,False,dArea/dE,0.8632,23.149,1,1,0.5767,0.159,0.030-0.474,,11
+Fe,up,6,9,matched,electron,electron,True,topology,0.2272,15.266,1,1,0.1524,0.323,0.148-0.369,,4
+Co_hcp,down,,6,JARVIS only,,hole,,topology,0.9983,0.502,1,3,0.0252,0.124,0.087-0.176,,5
+Co_hcp,down,7,7,matched,electron,hole,False,topology,0.9495,5.93,1,3,0.2209,0.209,0.039-0.372,? - ?,6
+Co_hcp,down,8,8,matched,electron,electron,True,dArea/dE,0.3577,14.719,1,1,0.7786,0.119,0.047-0.164,? - ?,4
+Co_hcp,down,9,9,matched,electron,electron,True,topology,0.0746,4.849,1,1,0.2389,0.129,0.090-0.197,? - ?,4
+Co_hcp,down,10,10,matched,electron,electron,True,topology,0.0524,3.835,1,2,0.1949,0.122,0.054-0.166,? - ?,7
+Co_hcp,up,11,11,matched,electron,electron,True,dArea/dE,0.4991,11.83,1,1,0.1996,0.364,0.191-0.485,,2
+Co_hcp,up,12,12,matched,electron,electron,True,topology,0.0777,5.372,1,1,0.1011,0.335,0.153-0.472,,3
+Co_fcc,down,3,3,matched,hole,hole,True,topology,0.9678,5.861,1,3,0.0529,0.338,0.294-0.373,0.04 - 0.43,5
+Co_fcc,down,4,4,matched,electron,hole,False,dArea/dE,0.637,25.903,1,1,0.5852,0.145,0.056-0.222,0.04 - 0.43,9
+Co_fcc,down,5,5,matched,electron,electron,True,topology,0.0816,15.691,1,1,0.4336,0.122,0.060-0.191,0.04 - 0.43,12
+Co_fcc,up,6,6,matched,electron,electron,True,dArea/dE,0.3065,19.558,1,1,0.1482,0.406,0.261-0.552,,5
+Ni,down,3,6,matched,hole,hole,True,topology,0.9944,1.943,1,9,0.0368,0.164,0.039-0.200,0.04 - 0.30,5
+Ni,down,4,7,matched,hole,hole,True,topology,0.9872,3.575,1,3,0.1471,0.079,0.047-0.141,0.04 - 0.30,7
+Ni,down,5,8,matched,electron,electron,True,topology,0.5132,35.443,1,1,1.0866,0.105,0.065-0.168,0.04 - 0.30,8
+Ni,down,6,9,matched,electron,electron,True,topology,0.175,14.925,1,1,0.2645,0.173,0.071-0.273,0.04 - 0.30,4
+Ni,up,6,9,matched,electron,electron,True,dArea/dE,0.2999,19.39,1,1,0.169,0.356,0.232-0.532,,5
+Cu,,6,9,matched,electron,electron,True,dArea/dE,1.0006,22.744,1,1,0.2949,0.52,0.346-0.591,,5
+Zn,,11,11,matched,electron,hole,False,dArea/dE,1.976,1.917,1,2,0.048,0.751,0.210-1.006,,2
+Zn,,12,12,matched,hole,hole,True,dArea/dE,1.7872,8.414,1,2,0.2489,0.648,0.136-0.937,,2
+Zn,,13,13,matched,electron,electron,True,topology,0.2395,5.665,1,1,0.1326,0.761,0.493-0.850,,3
+Rb,,1,5,matched,electron,electron,True,topology,0.9902,6.18,1,1,0.903,0.328,0.264-0.356,,3
+Sr,,1,,HZDR only,electron,,,,,,,,,,,,
+Sr,,2,5,matched,electron,hole,False,topology,1.9832,1.433,1,42,0.9154,0.073,0.002-0.161,,9
+Y,,3,11,matched,hole,hole,True,dArea/dE,1.3982,8.203,1,1,2.3045,0.144,0.040-0.214,,9
+Y,,4,12,matched,hole,electron,False,dArea/dE,0.582,6.921,1,1,2.0939,0.14,0.022-0.274,,7
+Zr,,3,,HZDR only,hole,,,,,,,,,,,,
+Zr,,4,11,matched,hole,hole,True,topology,1.9289,1.659,1,1,0.1804,0.257,0.063-0.324,,4
+Zr,,5,12,matched,electron,hole,False,dArea/dE,1.8508,2.91,1,1,0.3648,0.223,0.062-0.320,,4
+Zr,,6,13,matched,electron,electron,True,topology,0.1602,4.51,2,1,0.9062,0.163,0.025-0.292,,7
+Nb,,2,5,matched,hole,hole,True,topology,1.9573,3.369,1,1,0.2022,0.187,0.109-0.413,,6
+Nb,,3,6,matched,hole,hole,True,dArea/dE,1.0669,34.866,1,7,1.2799,0.321,0.078-0.571,,17
+Mo,,3,6,matched,electron,hole,False,topology,1.783,13.047,1,7,0.2271,0.518,0.292-0.671,,10
+Mo,,4,7,matched,electron,electron,True,topology,0.2006,11.006,1,1,0.3403,0.305,0.128-0.441,,9
+Mo,,5,8,matched,electron,electron,True,topology,0.0113,1.862,6,1,0.0484,0.347,0.231-0.416,,4
+Ru,,7,13,matched,hole,hole,True,topology,1.9388,4.962,1,9,0.1837,0.444,0.230-0.705,,10
+Ru,,8,14,matched,electron,hole,False,dArea/dE,1.3014,12.733,1,1,0.6727,0.315,0.143-0.577,,4
+Ru,,9,15,matched,electron,electron,True,topology,0.4483,8.192,1,1,0.4606,0.289,0.202-0.432,,5
+Ru,,10,16,matched,hole,electron,False,topology,0.3123,7.295,1,2,0.3655,0.32,0.229-0.525,,9
+Ag,,6,6,matched,electron,electron,True,dArea/dE,0.9962,17.813,1,1,0.2723,0.659,0.250-0.720,,5
+Cd,,11,11,matched,electron,hole,False,topology,1.9877,0.828,1,2,0.0353,0.654,0.081-0.859,,2
+Cd,,12,12,matched,hole,hole,True,dArea/dE,1.801,7.539,1,16,0.3417,0.665,0.016-0.937,,3
+Cd,,13,13,matched,electron,electron,True,topology,0.2056,5.094,20,1,0.3357,0.605,0.022-0.819,,11
+Cd,,,14,JARVIS only,,electron,,topology,0.0016,0.23,3,1,0.0223,0.285,0.110-0.431,,5
+La,,2,6,matched,electron,electron,True,dArea/dE,0.9933,19.193,1,1,1.9557,0.227,0.039-0.429,,15
+Ba,,1,5,matched,electron,hole,False,topology,1.8544,4.212,1,2,0.8181,0.182,0.088-0.247,,7
+Ba,,2,6,matched,electron,electron,True,topology,0.1659,2.487,1,1,0.448,0.187,0.126-0.217,,3
+Ta,,2,5,matched,hole,hole,True,topology,1.9031,4.744,1,1,0.2175,0.233,0.173-0.427,,4
+Ta,,3,6,matched,hole,hole,True,dArea/dE,1.1135,31.742,1,7,1.0821,0.328,0.120-0.643,,13
+W,,3,6,matched,hole,hole,True,topology,1.8452,9.323,1,7,0.1625,0.55,0.289-0.796,,10
+W,,4,7,matched,electron,electron,True,topology,0.1445,9.311,13,1,0.2828,0.334,0.041-0.467,,12
+W,,,8,JARVIS only,,electron,,topology,0.003,0.756,6,1,0.0184,0.385,0.215-0.524,,3
+Au,,6,6,matched,electron,electron,True,dArea/dE,1.0156,17.863,1,1,0.2972,0.613,0.416-0.736,,6
+In_tet,,13,7,matched,hole,hole,True,topology,0.9894,17.513,1,1,0.3944,0.718,0.125-0.969,,4
+In_tet,,14,8,matched,electron,electron,True,topology,0.0131,1.578,12,1,0.047,0.553,0.083-0.755,,3
+Ir,,,3,JARVIS only,,hole,,topology,1.9871,1.661,1,3,0.0213,0.643,0.577-0.751,,5
+Ir,,4,4,matched,hole,hole,True,topology,1.9165,6.096,1,3,0.1577,0.324,0.236-0.491,,6
+Ir,,5,5,matched,electron,electron,True,topology,0.8261,23.653,1,1,0.5187,0.397,0.224-0.587,,8
+Ir,,6,6,matched,electron,electron,True,topology,0.2671,9.176,1,1,0.2512,0.315,0.132-0.397,,4
+Pb,,7,7,matched,hole,hole,True,topology,1.6298,6.76,1,1,0.167,0.726,0.560-0.863,,3
+Pb,,8,8,matched,hole,electron,False,dArea/dE,0.3716,11.41,1,1,0.3601,0.572,0.409-0.744,,10
+Pd,,4,4,matched,hole,hole,True,topology,1.9933,1.075,1,3,0.047,0.201,0.123-0.249,,6
+Pd,,5,5,matched,hole,hole,True,dArea/dE,1.689,19.103,1,1,2.0964,0.09,0.012-0.141,,13
+Pd,,6,6,matched,electron,electron,True,topology,0.3854,11.781,1,1,0.2443,0.418,0.346-0.566,,4
+Pt,,4,4,matched,hole,hole,True,topology,1.9949,0.897,1,3,0.0256,0.314,0.213-0.375,,5
+Pt,,5,5,matched,hole,hole,True,dArea/dE,1.5576,27.112,1,1,1.8948,0.146,0.022-0.263,,17
+Pt,,6,6,matched,electron,electron,True,topology,0.4695,14.033,3,1,0.3008,0.416,0.084-0.618,,4
+Rh,,3,6,matched,hole,hole,True,topology,1.9739,2.787,1,3,0.0538,0.409,0.305-0.449,,5
+Rh,,4,7,matched,hole,hole,True,topology,1.915,7.429,1,7,0.2459,0.261,0.170-0.534,,11
+Rh,,5,8,matched,electron,electron,True,topology,0.8273,25.982,1,1,0.7711,0.281,0.158-0.438,,8
+Rh,,6,9,matched,electron,electron,True,topology,0.2795,10.166,1,1,0.2722,0.303,0.128-0.412,,5
+Tc_fcc,,3,6,matched,hole,hole,True,topology,1.8527,8.282,1,3,0.1242,0.546,0.431-0.600,,5
+Tc_fcc,,4,7,matched,electron,hole,False,dArea/dE,1.0745,26.93,1,5,0.7062,0.33,0.152-0.531,,12
+Tc_fcc,,5,8,matched,electron,electron,True,topology,0.0713,9.003,1,1,0.3804,0.216,0.104-0.372,,12
+Tc_hcp,,5,,HZDR only,hole,,,,,,,,,,,,
+Tc_hcp,,6,12,matched,hole,hole,True,topology,1.9058,5.031,1,3,0.2435,0.352,0.156-0.576,,6
+Tc_hcp,,7,13,matched,hole,hole,True,topology,1.5745,10.904,1,3,0.5608,0.354,0.129-0.590,,5
+Tc_hcp,,8,14,matched,hole,electron,False,dArea/dE,0.4622,10.217,1,3,0.7693,0.233,0.062-0.450,,11
+Tc_hcp,,9,15,matched,electron,electron,True,topology,0.0679,3.089,1,1,0.3368,0.177,0.033-0.300,,10
+Tc_hcp,,10,16,matched,electron,electron,True,topology,0.0002,0.018,10,1,0.0241,0.022,0.005-0.054,,2
+Hf,,3,9,matched,hole,hole,True,topology,1.9466,1.454,1,2,0.168,0.273,0.032-0.325,,6
+Hf,,4,10,matched,hole,hole,True,dArea/dE,1.8148,3.185,1,1,0.3452,0.233,0.112-0.265,,3
+Hf,,5,11,matched,electron,electron,True,topology,0.1645,3.875,2,1,0.5038,0.208,0.083-0.371,,3
+Hf,,6,12,matched,electron,electron,True,topology,0.0385,1.549,2,1,0.3839,0.118,0.022-0.207,,3
+Os,,8,13,matched,electron,hole,False,topology,1.9847,1.557,1,6,0.0564,0.455,0.318-0.545,,5
+Os,,9,14,matched,electron,hole,False,dArea/dE,1.2972,12.156,1,1,0.5858,0.351,0.129-0.561,,4
+Os,,10,15,matched,electron,electron,True,topology,0.4126,7.453,1,1,0.3471,0.362,0.267-0.476,,5
+Os,,,16,JARVIS only,,electron,,topology,0.3058,6.27,1,2,0.2913,0.356,0.287-0.456,,8
+Re,,5,11,matched,hole,hole,True,topology,1.9917,0.9,1,3,0.0317,0.489,0.336-0.588,,5
+Re,,6,12,matched,hole,hole,True,topology,1.943,3.796,1,3,0.1673,0.42,0.163-0.716,,6
+Re,,7,13,matched,electron,hole,False,dArea/dE,1.666,10.261,1,1,0.6048,0.327,0.067-0.556,,5
+Re,,8,14,matched,hole,electron,False,dArea/dE,0.3782,8.509,1,2,0.5551,0.277,0.085-0.487,,12
+Re,,9,15,matched,electron,electron,True,topology,0.0294,2.168,7,1,0.196,0.209,0.016-0.362,,10
+Re,,,16,JARVIS only,,electron,,topology,0.0004,0.109,6,1,0.0226,0.084,0.057-0.130,,1
+Sn,,25,13,matched,hole,hole,True,topology,1.9765,1.191,1,2,0.071,0.575,0.249-0.807,,6
+Sn,,26,14,matched,hole,hole,True,dArea/dE,1.531,8.378,1,1,0.436,0.659,0.203-0.937,,7
+Sn,,27,15,matched,electron,electron,True,dArea/dE,0.4827,7.507,1,1,0.4545,0.566,0.154-0.804,,6
+Sn,,28,16,matched,electron,electron,True,topology,0.016,0.734,2,1,0.0667,0.38,0.150-0.576,,3
+Sn,,29,,HZDR only,electron,,,,,,,,,,,,
+Sn,,30,,HZDR only,electron,,,,,,,,,,,,
+Sn,,31,,HZDR only,electron,,,,,,,,,,,,

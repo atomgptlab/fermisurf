@@ -1,0 +1,354 @@
+{
+  "vasprun": "/home/kchoudh2/fermidb/FermiDB/jarvis_vasp/Cr/OPT-LOPTICS/vasprun.xml",
+  "element": "Cr",
+  "spacegroup": 229,
+  "natoms": 1,
+  "lattice_abc_A": [
+    2.459796203080247,
+    2.459796203080247,
+    2.459796203080247
+  ],
+  "potcar": [
+    "PAW_PBE Cr_pv 02Aug2007"
+  ],
+  "nelect": 12.0,
+  "ispin_file": 1,
+  "spin_mode": "up",
+  "efermi_eV": 10.99027004,
+  "bands_below_window": 4,
+  "interpolation_factor": 5,
+  "mesh": [
+    67,
+    67,
+    67
+  ],
+  "bz_volume_A3": 21.650309812705512,
+  "dhva_directions": [
+    "[100]",
+    "[110]",
+    "[111]"
+  ],
+  "ws_cell_plots": true,
+  "bands": [
+    {
+      "band": 6,
+      "spin": null,
+      "type": "hole",
+      "type_rule": "topology",
+      "occupied_fraction": 0.908619078809561,
+      "electrons": 1.817238157619122,
+      "holes": 0.1827618423808779,
+      "fs_volume_A3": 19.671884557962084,
+      "area_A2": 13.539949293179898,
+      "dArea_dE_A2_per_eV": -13.339637203431165,
+      "n_occupied_regions": 1,
+      "n_empty_regions": 7,
+      "occupied_percolates": true,
+      "empty_percolates": false,
+      "n_sheet_pieces_in_cell": 26,
+      "dos_states_eV_cell": 0.2395830304854539,
+      "plasma_eV": 5.908694142007656,
+      "vF_mean_ms": 805507.1769019006,
+      "vF_range_ms": [
+        390696.6741262916,
+        941618.3061226094
+      ],
+      "vF_mean_au": 0.36819965944458755,
+      "vF_range_au": [
+        0.17858857932553593,
+        0.4304164501359344
+      ],
+      "dhva": {
+        "[100]": [
+          {
+            "kind": "max",
+            "area_A2": 0.2451866442070815,
+            "F_T": 2568.5185604581197,
+            "mstar": -0.39179826450484145,
+            "carrier": "hole",
+            "h_frac_period": 4.4731578992552133e-07
+          },
+          {
+            "kind": "max",
+            "area_A2": 0.29632034356585063,
+            "F_T": 3104.183365091433,
+            "mstar": -0.472903899142656,
+            "carrier": "hole",
+            "h_frac_period": 0.4999997153572606
+          },
+          {
+            "kind": "max",
+            "area_A2": 1.8314934111857655,
+            "F_T": 19186.301257152758,
+            "mstar": -1.5535676589385312,
+            "carrier": "hole",
+            "h_frac_period": 5.418717535951087e-08
+          }
+        ],
+        "[110]": [
+          {
+            "kind": "max",
+            "area_A2": 0.2529963867751669,
+            "F_T": 2650.3316168070833,
+            "mstar": -0.43104791128836717,
+            "carrier": "hole",
+            "h_frac_period": -8.859493521238669e-08
+          },
+          {
+            "kind": "max",
+            "area_A2": 0.2621114340904524,
+            "F_T": 2745.818743703731,
+            "mstar": -0.4104571936794102,
+            "carrier": "hole",
+            "h_frac_period": 0.4999937736814286
+          },
+          {
+            "kind": "max",
+            "area_A2": 0.37749127459155696,
+            "F_T": 3954.5112595142036,
+            "mstar": -0.5093339269062654,
+            "carrier": "hole",
+            "h_frac_period": 1.291977778873073e-13
+          },
+          {
+            "kind": "max",
+            "area_A2": 1.393157450079258,
+            "F_T": 14594.395138206843,
+            "mstar": -1.1199435520877339,
+            "carrier": "hole",
+            "h_frac_period": -2.3734973727946146e-07
+          }
+        ],
+        "[111]": [
+          {
+            "kind": "max",
+            "area_A2": 0.24296744791608857,
+            "F_T": 2545.2707735276826,
+            "mstar": -0.39159221153063983,
+            "carrier": "hole",
+            "h_frac_period": -0.49999258937694685
+          },
+          {
+            "kind": "max",
+            "area_A2": 0.3184695396866966,
+            "F_T": 3336.213219407522,
+            "mstar": -0.47878034865910885,
+            "carrier": "hole",
+            "h_frac_period": -2.9732634947129374e-06
+          },
+          {
+            "kind": "max",
+            "area_A2": 1.2716850721488606,
+            "F_T": 13321.87860980371,
+            "mstar": -0.9362470812857543,
+            "carrier": "hole",
+            "h_frac_period": 0.49999617911793287
+          }
+        ]
+      }
+    },
+    {
+      "band": 7,
+      "spin": null,
+      "type": "electron",
+      "type_rule": "topology",
+      "occupied_fraction": 0.0870685556401552,
+      "electrons": 0.1741371112803104,
+      "holes": 1.8258628887196897,
+      "fs_volume_A3": 1.885061204554148,
+      "area_A2": 12.308023941512108,
+      "dArea_dE_A2_per_eV": 18.574749665617585,
+      "n_occupied_regions": 1,
+      "n_empty_regions": 1,
+      "occupied_percolates": false,
+      "empty_percolates": true,
+      "n_sheet_pieces_in_cell": 1,
+      "dos_states_eV_cell": 0.42527629679909607,
+      "plasma_eV": 4.084169236563349,
+      "vF_mean_ms": 423372.4168331528,
+      "vF_range_ms": [
+        249726.41295260773,
+        616254.5239734979
+      ],
+      "vF_mean_au": 0.1935247557889649,
+      "vF_range_au": [
+        0.11415066536975961,
+        0.28169172462365555
+      ],
+      "dhva": {
+        "[100]": [
+          {
+            "kind": "min",
+            "area_A2": 0.1318886568980242,
+            "F_T": 1381.6350570480379,
+            "mstar": 0.6526236587856046,
+            "carrier": "electron",
+            "h_frac_period": 0.3002277965606917
+          },
+          {
+            "kind": "max",
+            "area_A2": 0.3482200238743684,
+            "F_T": 3647.8724089436046,
+            "mstar": 1.003500234389049,
+            "carrier": "electron",
+            "h_frac_period": 0.45337266656992664
+          },
+          {
+            "kind": "max",
+            "area_A2": 2.645769458945663,
+            "F_T": 27716.468749642027,
+            "mstar": 4.611555020465824,
+            "carrier": "electron",
+            "h_frac_period": 6.414921668704099e-13
+          }
+        ],
+        "[110]": [
+          {
+            "kind": "max",
+            "area_A2": 0.3612110327184692,
+            "F_T": 3783.963212107282,
+            "mstar": 1.053514211716971,
+            "carrier": "electron",
+            "h_frac_period": -0.43548067671128293
+          },
+          {
+            "kind": "min",
+            "area_A2": 0.7743383321226611,
+            "F_T": 8111.789223117054,
+            "mstar": 2.3969648512246655,
+            "carrier": "electron",
+            "h_frac_period": 0.22746849770668856
+          },
+          {
+            "kind": "max",
+            "area_A2": 0.837614304365379,
+            "F_T": 8774.653669351681,
+            "mstar": 2.494494091866037,
+            "carrier": "electron",
+            "h_frac_period": -0.29857602347082834
+          },
+          {
+            "kind": "max",
+            "area_A2": 1.811347230289087,
+            "F_T": 18975.25452692482,
+            "mstar": 2.8787078901422145,
+            "carrier": "electron",
+            "h_frac_period": -9.585116751603075e-13
+          }
+        ],
+        "[111]": [
+          {
+            "kind": "min",
+            "area_A2": 0.9800265604632663,
+            "F_T": 10266.531516968855,
+            "mstar": 1.3656013513279583,
+            "carrier": "electron",
+            "h_frac_period": 0.07341596755442885
+          },
+          {
+            "kind": "min",
+            "area_A2": 0.9997222230358505,
+            "F_T": 10472.858721461593,
+            "mstar": 1.352252031028663,
+            "carrier": "electron",
+            "h_frac_period": 2.151187722185775e-11
+          },
+          {
+            "kind": "max",
+            "area_A2": 1.00015678539006,
+            "F_T": 10477.411096147714,
+            "mstar": 1.3462527911044453,
+            "carrier": "electron",
+            "h_frac_period": 0.012455820613487474
+          }
+        ]
+      }
+    },
+    {
+      "band": 8,
+      "spin": null,
+      "type": "electron",
+      "type_rule": "topology",
+      "occupied_fraction": 0.002533556321755003,
+      "electrons": 0.005067112643510006,
+      "holes": 1.99493288735649,
+      "fs_volume_A3": 0.05485227929393442,
+      "area_A2": 1.3146554926717509,
+      "dArea_dE_A2_per_eV": 7.7952805950131046,
+      "n_occupied_regions": 6,
+      "n_empty_regions": 1,
+      "occupied_percolates": false,
+      "empty_percolates": true,
+      "n_sheet_pieces_in_cell": 6,
+      "dos_states_eV_cell": 0.044312365612072184,
+      "plasma_eV": 1.3344772573675372,
+      "vF_mean_ms": 423168.9813773445,
+      "vF_range_ms": [
+        324767.1205404418,
+        522154.4818562207
+      ],
+      "vF_mean_au": 0.19343176485394223,
+      "vF_range_au": [
+        0.14845198976588767,
+        0.23867832330976207
+      ],
+      "dhva": {
+        "[100]": [
+          {
+            "kind": "max",
+            "area_A2": 0.04840700243510238,
+            "F_T": 507.10055848592935,
+            "mstar": 0.3411549242833825,
+            "carrier": "electron",
+            "h_frac_period": 3.117560713271042e-06
+          },
+          {
+            "kind": "max",
+            "area_A2": 0.07404316082626011,
+            "F_T": 775.6590228324592,
+            "mstar": 0.46865499401900473,
+            "carrier": "electron",
+            "h_frac_period": 0.31521188517833015
+          }
+        ],
+        "[110]": [
+          {
+            "kind": "max",
+            "area_A2": 0.04803402252126802,
+            "F_T": 503.1933071979982,
+            "mstar": 0.32638731749199734,
+            "carrier": "electron",
+            "h_frac_period": -4.297436911519339e-06
+          },
+          {
+            "kind": "max",
+            "area_A2": 0.05585878060467594,
+            "F_T": 585.163662611621,
+            "mstar": 0.3750240505992657,
+            "carrier": "electron",
+            "h_frac_period": 0.32320689910430933
+          }
+        ],
+        "[111]": [
+          {
+            "kind": "max",
+            "area_A2": 0.05185355007350243,
+            "F_T": 543.2057941824419,
+            "mstar": 0.3414362812349843,
+            "carrier": "electron",
+            "h_frac_period": 0.162081343814407
+          }
+        ]
+      }
+    }
+  ],
+  "totals": {
+    "electron_count_from_bands": 11.996442381542941,
+    "dos_EF_states_eV_cell": 0.7091716928966222,
+    "dos_EF_states_eV_atom": 0.7091716928966222,
+    "gamma_band_mJ_mol_K2": 1.6712340114801798,
+    "plasma_eV": 7.305746667324102
+  },
+  "jid": "JVASP-78338",
+  "source_set": "OPT-LOPTICS"
+}

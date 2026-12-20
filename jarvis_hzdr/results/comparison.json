@@ -1,0 +1,1871 @@
+[
+  {
+    "folder": "Li",
+    "status": "ok",
+    "jid": "JVASP-913",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 229,
+    "hzdr_a_A": 3.487,
+    "jarvis_a_A": 3.427,
+    "hzdr_c_A": "",
+    "jarvis_c_A": "",
+    "band_offset": -1,
+    "hzdr_bands": 1,
+    "jarvis_bands": 1,
+    "matched": 1,
+    "type_agree": 1,
+    "electron_count": 2.997,
+    "nelect": 3.0,
+    "dos_EF_per_atom": 0.4712,
+    "gamma_band": 1.11,
+    "plasma_eV": 6.77,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 1,
+        "jarvis_band": 2,
+        "spin": null,
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "Be",
+    "status": "ok",
+    "jid": "JVASP-834",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 194,
+    "hzdr_a_A": 2.265,
+    "jarvis_a_A": 2.265,
+    "hzdr_c_A": 3.588,
+    "jarvis_c_A": 3.566,
+    "band_offset": -2,
+    "hzdr_bands": 2,
+    "jarvis_bands": 2,
+    "matched": 2,
+    "type_agree": 2,
+    "electron_count": 8.001,
+    "nelect": 8.0,
+    "dos_EF_per_atom": 0.0625,
+    "gamma_band": 0.147,
+    "plasma_eV": 5.445,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 2,
+        "jarvis_band": 4,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 3,
+        "jarvis_band": 5,
+        "spin": null,
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "Na",
+    "status": "ok",
+    "jid": "JVASP-25140",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 229,
+    "hzdr_a_A": 4.223,
+    "jarvis_a_A": 4.176,
+    "hzdr_c_A": "",
+    "jarvis_c_A": "",
+    "band_offset": -3,
+    "hzdr_bands": 1,
+    "jarvis_bands": 1,
+    "matched": 1,
+    "type_agree": 1,
+    "electron_count": 6.997,
+    "nelect": 7.0,
+    "dos_EF_per_atom": 0.4697,
+    "gamma_band": 1.107,
+    "plasma_eV": 6.028,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 1,
+        "jarvis_band": 4,
+        "spin": null,
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "Mg",
+    "status": "ok",
+    "jid": "JVASP-919",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 194,
+    "hzdr_a_A": 3.207,
+    "jarvis_a_A": 3.179,
+    "hzdr_c_A": 5.207,
+    "jarvis_c_A": 5.171,
+    "band_offset": -6,
+    "hzdr_bands": 4,
+    "jarvis_bands": 4,
+    "matched": 4,
+    "type_agree": 3,
+    "electron_count": 15.999,
+    "nelect": 16.0,
+    "dos_EF_per_atom": 0.4325,
+    "gamma_band": 1.019,
+    "plasma_eV": 7.398,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 1,
+        "jarvis_band": 7,
+        "spin": null,
+        "type_match": false
+      },
+      {
+        "hzdr_band": 2,
+        "jarvis_band": 8,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 3,
+        "jarvis_band": 9,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 4,
+        "jarvis_band": 10,
+        "spin": null,
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "Al",
+    "status": "ok",
+    "jid": "JVASP-14615",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 225,
+    "hzdr_a_A": 4.048,
+    "jarvis_a_A": 4.067,
+    "hzdr_c_A": "",
+    "jarvis_c_A": "",
+    "band_offset": 0,
+    "hzdr_bands": 2,
+    "jarvis_bands": 2,
+    "matched": 2,
+    "type_agree": 2,
+    "electron_count": 3.002,
+    "nelect": 3.0,
+    "dos_EF_per_atom": 0.4177,
+    "gamma_band": 0.984,
+    "plasma_eV": 12.188,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 2,
+        "jarvis_band": 2,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 3,
+        "jarvis_band": 3,
+        "spin": null,
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "K",
+    "status": "ok",
+    "jid": "JVASP-14800",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 229,
+    "hzdr_a_A": 5.313,
+    "jarvis_a_A": 5.193,
+    "hzdr_c_A": "",
+    "jarvis_c_A": "",
+    "band_offset": -4,
+    "hzdr_bands": 1,
+    "jarvis_bands": 1,
+    "matched": 1,
+    "type_agree": 1,
+    "electron_count": 8.992,
+    "nelect": 9.0,
+    "dos_EF_per_atom": 0.7789,
+    "gamma_band": 1.835,
+    "plasma_eV": 4.192,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 1,
+        "jarvis_band": 5,
+        "spin": null,
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "Ca",
+    "status": "ok",
+    "jid": "JVASP-14729",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 225,
+    "hzdr_a_A": 5.572,
+    "jarvis_a_A": 5.457,
+    "hzdr_c_A": "",
+    "jarvis_c_A": "",
+    "band_offset": -4,
+    "hzdr_bands": 2,
+    "jarvis_bands": 2,
+    "matched": 2,
+    "type_agree": 1,
+    "electron_count": 10.013,
+    "nelect": 10.0,
+    "dos_EF_per_atom": 1.9558,
+    "gamma_band": 4.609,
+    "plasma_eV": 2.502,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 1,
+        "jarvis_band": 5,
+        "spin": null,
+        "type_match": false
+      },
+      {
+        "hzdr_band": 2,
+        "jarvis_band": 6,
+        "spin": null,
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "Sc",
+    "status": "ok",
+    "jid": "JVASP-996",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 194,
+    "hzdr_a_A": 3.307,
+    "jarvis_a_A": 3.291,
+    "hzdr_c_A": 5.271,
+    "jarvis_c_A": 5.102,
+    "band_offset": -8,
+    "hzdr_bands": 2,
+    "jarvis_bands": 2,
+    "matched": 2,
+    "type_agree": 0,
+    "electron_count": 21.917,
+    "nelect": 22.0,
+    "dos_EF_per_atom": 1.9005,
+    "gamma_band": 4.479,
+    "plasma_eV": 3.898,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 3,
+        "jarvis_band": 11,
+        "spin": null,
+        "type_match": false
+      },
+      {
+        "hzdr_band": 4,
+        "jarvis_band": 12,
+        "spin": null,
+        "type_match": false
+      }
+    ]
+  },
+  {
+    "folder": "Ti",
+    "status": "ok",
+    "jid": "JVASP-25181",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 194,
+    "hzdr_a_A": 2.948,
+    "jarvis_a_A": 2.921,
+    "hzdr_c_A": 4.678,
+    "jarvis_c_A": 4.625,
+    "band_offset": -6,
+    "hzdr_bands": 4,
+    "jarvis_bands": 4,
+    "matched": 4,
+    "type_agree": 4,
+    "electron_count": 19.955,
+    "nelect": 20.0,
+    "dos_EF_per_atom": 0.9765,
+    "gamma_band": 2.301,
+    "plasma_eV": 3.583,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 3,
+        "jarvis_band": 9,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 4,
+        "jarvis_band": 10,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 5,
+        "jarvis_band": 11,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 6,
+        "jarvis_band": 12,
+        "spin": null,
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "V",
+    "status": "ok",
+    "jid": "JVASP-1041",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 229,
+    "hzdr_a_A": 3.022,
+    "jarvis_a_A": 2.989,
+    "hzdr_c_A": "",
+    "jarvis_c_A": "",
+    "band_offset": -3,
+    "hzdr_bands": 2,
+    "jarvis_bands": 2,
+    "matched": 2,
+    "type_agree": 2,
+    "electron_count": 11.031,
+    "nelect": 11.0,
+    "dos_EF_per_atom": 1.7762,
+    "gamma_band": 4.186,
+    "plasma_eV": 8.301,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 2,
+        "jarvis_band": 5,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 3,
+        "jarvis_band": 6,
+        "spin": null,
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "Cr",
+    "status": "ok",
+    "jid": "JVASP-78338",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 229,
+    "hzdr_a_A": 2.879,
+    "jarvis_a_A": 2.84,
+    "hzdr_c_A": "",
+    "jarvis_c_A": "",
+    "band_offset": -3,
+    "hzdr_bands": 2,
+    "jarvis_bands": 3,
+    "matched": 2,
+    "type_agree": 1,
+    "electron_count": 11.996,
+    "nelect": 12.0,
+    "dos_EF_per_atom": 0.7092,
+    "gamma_band": 1.671,
+    "plasma_eV": 7.306,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 3,
+        "jarvis_band": 6,
+        "spin": null,
+        "type_match": false
+      },
+      {
+        "hzdr_band": 4,
+        "jarvis_band": 7,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": null,
+        "jarvis_band": 8,
+        "spin": null
+      }
+    ]
+  },
+  {
+    "folder": "Fe",
+    "status": "ok",
+    "jid": "JVASP-14619",
+    "source": "DFT-SCF",
+    "spacegroup": 229,
+    "hzdr_a_A": 2.858,
+    "jarvis_a_A": 2.825,
+    "hzdr_c_A": "",
+    "jarvis_c_A": "",
+    "band_offset": -3,
+    "hzdr_bands": 4,
+    "jarvis_bands": 6,
+    "matched": 4,
+    "type_agree": 2,
+    "electron_count": 14.001,
+    "nelect": 14.0,
+    "dos_EF_per_atom": 1.0262,
+    "gamma_band": 2.418,
+    "plasma_eV": 6.842,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 3,
+        "jarvis_band": 6,
+        "spin": "down",
+        "type_match": false,
+        "hzdr_vF_range": [
+          0.07,
+          0.34
+        ],
+        "jarvis_vF_range_hartree_au": [
+          0.12029337802284087,
+          0.3549344644459665
+        ]
+      },
+      {
+        "hzdr_band": 4,
+        "jarvis_band": 7,
+        "spin": "down",
+        "type_match": true,
+        "hzdr_vF_range": [
+          0.07,
+          0.34
+        ],
+        "jarvis_vF_range_hartree_au": [
+          0.09319795381845684,
+          0.2343551617800917
+        ]
+      },
+      {
+        "hzdr_band": null,
+        "jarvis_band": 6,
+        "spin": "up"
+      },
+      {
+        "hzdr_band": null,
+        "jarvis_band": 7,
+        "spin": "up"
+      },
+      {
+        "hzdr_band": 5,
+        "jarvis_band": 8,
+        "spin": "up",
+        "type_match": false
+      },
+      {
+        "hzdr_band": 6,
+        "jarvis_band": 9,
+        "spin": "up",
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "Co_hcp",
+    "status": "ok",
+    "jid": "JVASP-78763",
+    "source": "DFT-SCF",
+    "spacegroup": 194,
+    "hzdr_a_A": 2.503,
+    "jarvis_a_A": 2.488,
+    "hzdr_c_A": 4.064,
+    "jarvis_c_A": 4.02,
+    "band_offset": 0,
+    "hzdr_bands": 6,
+    "jarvis_bands": 7,
+    "matched": 6,
+    "type_agree": 5,
+    "electron_count": 18.009,
+    "nelect": 18.0,
+    "dos_EF_per_atom": 0.8796,
+    "gamma_band": 2.073,
+    "plasma_eV": 5.991,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": null,
+        "jarvis_band": 6,
+        "spin": "down"
+      },
+      {
+        "hzdr_band": 7,
+        "jarvis_band": 7,
+        "spin": "down",
+        "type_match": false
+      },
+      {
+        "hzdr_band": 8,
+        "jarvis_band": 8,
+        "spin": "down",
+        "type_match": true
+      },
+      {
+        "hzdr_band": 9,
+        "jarvis_band": 9,
+        "spin": "down",
+        "type_match": true
+      },
+      {
+        "hzdr_band": 10,
+        "jarvis_band": 10,
+        "spin": "down",
+        "type_match": true
+      },
+      {
+        "hzdr_band": 11,
+        "jarvis_band": 11,
+        "spin": "up",
+        "type_match": true
+      },
+      {
+        "hzdr_band": 12,
+        "jarvis_band": 12,
+        "spin": "up",
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "Co_fcc",
+    "status": "ok",
+    "jid": "JVASP-25120",
+    "source": "DFT-SCF",
+    "spacegroup": 225,
+    "hzdr_a_A": 3.461,
+    "jarvis_a_A": 3.512,
+    "hzdr_c_A": "",
+    "jarvis_c_A": "",
+    "band_offset": 0,
+    "hzdr_bands": 4,
+    "jarvis_bands": 4,
+    "matched": 4,
+    "type_agree": 3,
+    "electron_count": 8.993,
+    "nelect": 9.0,
+    "dos_EF_per_atom": 1.2199,
+    "gamma_band": 2.875,
+    "plasma_eV": 7.391,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 3,
+        "jarvis_band": 3,
+        "spin": "down",
+        "type_match": true,
+        "hzdr_vF_range": [
+          0.04,
+          0.43
+        ],
+        "jarvis_vF_range_hartree_au": [
+          0.29385270587740075,
+          0.37277224845048523
+        ]
+      },
+      {
+        "hzdr_band": 4,
+        "jarvis_band": 4,
+        "spin": "down",
+        "type_match": false,
+        "hzdr_vF_range": [
+          0.04,
+          0.43
+        ],
+        "jarvis_vF_range_hartree_au": [
+          0.05618559153467885,
+          0.22192833817635732
+        ]
+      },
+      {
+        "hzdr_band": 5,
+        "jarvis_band": 5,
+        "spin": "down",
+        "type_match": true,
+        "hzdr_vF_range": [
+          0.04,
+          0.43
+        ],
+        "jarvis_vF_range_hartree_au": [
+          0.06014635409848026,
+          0.1910431700715454
+        ]
+      },
+      {
+        "hzdr_band": 6,
+        "jarvis_band": 6,
+        "spin": "up",
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "Ni",
+    "status": "ok",
+    "jid": "JVASP-14630",
+    "source": "DFT-SCF",
+    "spacegroup": 225,
+    "hzdr_a_A": 3.519,
+    "jarvis_a_A": 3.512,
+    "hzdr_c_A": "",
+    "jarvis_c_A": "",
+    "band_offset": -3,
+    "hzdr_bands": 5,
+    "jarvis_bands": 5,
+    "matched": 5,
+    "type_agree": 5,
+    "electron_count": 15.97,
+    "nelect": 16.0,
+    "dos_EF_per_atom": 1.704,
+    "gamma_band": 4.016,
+    "plasma_eV": 6.953,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 3,
+        "jarvis_band": 6,
+        "spin": "down",
+        "type_match": true,
+        "hzdr_vF_range": [
+          0.04,
+          0.3
+        ],
+        "jarvis_vF_range_hartree_au": [
+          0.038805295241270736,
+          0.20005929893334762
+        ]
+      },
+      {
+        "hzdr_band": 4,
+        "jarvis_band": 7,
+        "spin": "down",
+        "type_match": true,
+        "hzdr_vF_range": [
+          0.04,
+          0.3
+        ],
+        "jarvis_vF_range_hartree_au": [
+          0.046724008668833784,
+          0.1409713348018443
+        ]
+      },
+      {
+        "hzdr_band": 5,
+        "jarvis_band": 8,
+        "spin": "down",
+        "type_match": true,
+        "hzdr_vF_range": [
+          0.04,
+          0.3
+        ],
+        "jarvis_vF_range_hartree_au": [
+          0.0646222117292794,
+          0.16768753638638748
+        ]
+      },
+      {
+        "hzdr_band": 6,
+        "jarvis_band": 9,
+        "spin": "down",
+        "type_match": true,
+        "hzdr_vF_range": [
+          0.04,
+          0.3
+        ],
+        "jarvis_vF_range_hartree_au": [
+          0.07069975434696878,
+          0.2729905955105659
+        ]
+      },
+      {
+        "hzdr_band": 6,
+        "jarvis_band": 9,
+        "spin": "up",
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "Cu",
+    "status": "ok",
+    "jid": "JVASP-867",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 225,
+    "hzdr_a_A": 3.609,
+    "jarvis_a_A": 3.626,
+    "hzdr_c_A": "",
+    "jarvis_c_A": "",
+    "band_offset": -3,
+    "hzdr_bands": 1,
+    "jarvis_bands": 1,
+    "matched": 1,
+    "type_agree": 1,
+    "electron_count": 17.001,
+    "nelect": 17.0,
+    "dos_EF_per_atom": 0.2949,
+    "gamma_band": 0.695,
+    "plasma_eV": 9.098,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 6,
+        "jarvis_band": 9,
+        "spin": null,
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "Zn",
+    "status": "ok",
+    "jid": "JVASP-1056",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 194,
+    "hzdr_a_A": 2.662,
+    "jarvis_a_A": 2.629,
+    "hzdr_c_A": 4.99,
+    "jarvis_c_A": 5.206,
+    "band_offset": 0,
+    "hzdr_bands": 3,
+    "jarvis_bands": 3,
+    "matched": 3,
+    "type_agree": 2,
+    "electron_count": 24.003,
+    "nelect": 24.0,
+    "dos_EF_per_atom": 0.2148,
+    "gamma_band": 0.506,
+    "plasma_eV": 8.858,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 11,
+        "jarvis_band": 11,
+        "spin": null,
+        "type_match": false
+      },
+      {
+        "hzdr_band": 12,
+        "jarvis_band": 12,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 13,
+        "jarvis_band": 13,
+        "spin": null,
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "Rb",
+    "status": "ok",
+    "jid": "JVASP-25296",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 229,
+    "hzdr_a_A": 5.699,
+    "jarvis_a_A": 5.546,
+    "hzdr_c_A": "",
+    "jarvis_c_A": "",
+    "band_offset": -4,
+    "hzdr_bands": 1,
+    "jarvis_bands": 1,
+    "matched": 1,
+    "type_agree": 1,
+    "electron_count": 8.99,
+    "nelect": 9.0,
+    "dos_EF_per_atom": 0.903,
+    "gamma_band": 2.128,
+    "plasma_eV": 3.769,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 1,
+        "jarvis_band": 5,
+        "spin": null,
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "Sr",
+    "status": "ok",
+    "jid": "JVASP-21208",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 225,
+    "hzdr_a_A": 6.086,
+    "jarvis_a_A": 5.949,
+    "hzdr_c_A": "",
+    "jarvis_c_A": "",
+    "band_offset": -3,
+    "hzdr_bands": 2,
+    "jarvis_bands": 1,
+    "matched": 1,
+    "type_agree": 0,
+    "electron_count": 9.983,
+    "nelect": 10.0,
+    "dos_EF_per_atom": 0.9154,
+    "gamma_band": 2.157,
+    "plasma_eV": 0.858,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 1,
+        "jarvis_band": null,
+        "spin": null
+      },
+      {
+        "hzdr_band": 2,
+        "jarvis_band": 5,
+        "spin": null,
+        "type_match": false
+      }
+    ]
+  },
+  {
+    "folder": "Y",
+    "status": "ok",
+    "jid": "JVASP-14598",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 194,
+    "hzdr_a_A": 3.646,
+    "jarvis_a_A": 3.624,
+    "hzdr_c_A": 5.731,
+    "jarvis_c_A": 5.644,
+    "band_offset": -8,
+    "hzdr_bands": 2,
+    "jarvis_bands": 2,
+    "matched": 2,
+    "type_agree": 1,
+    "electron_count": 21.98,
+    "nelect": 22.0,
+    "dos_EF_per_atom": 2.1992,
+    "gamma_band": 5.183,
+    "plasma_eV": 3.877,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 3,
+        "jarvis_band": 11,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 4,
+        "jarvis_band": 12,
+        "spin": null,
+        "type_match": false
+      }
+    ]
+  },
+  {
+    "folder": "Zr",
+    "status": "ok",
+    "jid": "JVASP-14612",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 194,
+    "hzdr_a_A": 3.228,
+    "jarvis_a_A": 3.22,
+    "hzdr_c_A": 5.144,
+    "jarvis_c_A": 5.181,
+    "band_offset": -7,
+    "hzdr_bands": 4,
+    "jarvis_bands": 3,
+    "matched": 3,
+    "type_agree": 2,
+    "electron_count": 23.94,
+    "nelect": 24.0,
+    "dos_EF_per_atom": 0.7257,
+    "gamma_band": 1.71,
+    "plasma_eV": 3.562,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 3,
+        "jarvis_band": null,
+        "spin": null
+      },
+      {
+        "hzdr_band": 4,
+        "jarvis_band": 11,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 5,
+        "jarvis_band": 12,
+        "spin": null,
+        "type_match": false
+      },
+      {
+        "hzdr_band": 6,
+        "jarvis_band": 13,
+        "spin": null,
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "Nb",
+    "status": "ok",
+    "jid": "JVASP-14818",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 229,
+    "hzdr_a_A": 3.302,
+    "jarvis_a_A": 3.319,
+    "hzdr_c_A": "",
+    "jarvis_c_A": "",
+    "band_offset": -3,
+    "hzdr_bands": 2,
+    "jarvis_bands": 2,
+    "matched": 2,
+    "type_agree": 2,
+    "electron_count": 11.024,
+    "nelect": 11.0,
+    "dos_EF_per_atom": 1.4821,
+    "gamma_band": 3.493,
+    "plasma_eV": 9.096,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 2,
+        "jarvis_band": 5,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 3,
+        "jarvis_band": 6,
+        "spin": null,
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "Mo",
+    "status": "ok",
+    "jid": "JVASP-925",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 229,
+    "hzdr_a_A": 3.149,
+    "jarvis_a_A": 3.162,
+    "hzdr_c_A": "",
+    "jarvis_c_A": "",
+    "band_offset": -3,
+    "hzdr_bands": 3,
+    "jarvis_bands": 3,
+    "matched": 3,
+    "type_agree": 2,
+    "electron_count": 11.995,
+    "nelect": 12.0,
+    "dos_EF_per_atom": 0.6158,
+    "gamma_band": 1.451,
+    "plasma_eV": 8.68,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 3,
+        "jarvis_band": 6,
+        "spin": null,
+        "type_match": false
+      },
+      {
+        "hzdr_band": 4,
+        "jarvis_band": 7,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 5,
+        "jarvis_band": 8,
+        "spin": null,
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "Ru",
+    "status": "ok",
+    "jid": "JVASP-14664",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 194,
+    "hzdr_a_A": 2.704,
+    "jarvis_a_A": 2.725,
+    "hzdr_c_A": 4.281,
+    "jarvis_c_A": 4.297,
+    "band_offset": -6,
+    "hzdr_bands": 4,
+    "jarvis_bands": 4,
+    "matched": 4,
+    "type_agree": 2,
+    "electron_count": 28.001,
+    "nelect": 28.0,
+    "dos_EF_per_atom": 0.8412,
+    "gamma_band": 1.982,
+    "plasma_eV": 8.744,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 7,
+        "jarvis_band": 13,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 8,
+        "jarvis_band": 14,
+        "spin": null,
+        "type_match": false
+      },
+      {
+        "hzdr_band": 9,
+        "jarvis_band": 15,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 10,
+        "jarvis_band": 16,
+        "spin": null,
+        "type_match": false
+      }
+    ]
+  },
+  {
+    "folder": "Ag",
+    "status": "ok",
+    "jid": "JVASP-14606",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 225,
+    "hzdr_a_A": 4.085,
+    "jarvis_a_A": 4.124,
+    "hzdr_c_A": "",
+    "jarvis_c_A": "",
+    "band_offset": 0,
+    "hzdr_bands": 1,
+    "jarvis_bands": 1,
+    "matched": 1,
+    "type_agree": 1,
+    "electron_count": 10.996,
+    "nelect": 11.0,
+    "dos_EF_per_atom": 0.2723,
+    "gamma_band": 0.642,
+    "plasma_eV": 9.066,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 6,
+        "jarvis_band": 6,
+        "spin": null,
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "Cd",
+    "status": "ok",
+    "jid": "JVASP-14832",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 194,
+    "hzdr_a_A": 2.979,
+    "jarvis_a_A": 3.021,
+    "hzdr_c_A": 5.615,
+    "jarvis_c_A": 5.731,
+    "band_offset": 0,
+    "hzdr_bands": 3,
+    "jarvis_bands": 4,
+    "matched": 3,
+    "type_agree": 2,
+    "electron_count": 23.996,
+    "nelect": 24.0,
+    "dos_EF_per_atom": 0.3675,
+    "gamma_band": 0.866,
+    "plasma_eV": 7.804,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 11,
+        "jarvis_band": 11,
+        "spin": null,
+        "type_match": false
+      },
+      {
+        "hzdr_band": 12,
+        "jarvis_band": 12,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 13,
+        "jarvis_band": 13,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": null,
+        "jarvis_band": 14,
+        "spin": null
+      }
+    ]
+  },
+  {
+    "folder": "La",
+    "status": "ok",
+    "jid": "JVASP-25052",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 225,
+    "hzdr_a_A": 5.302,
+    "jarvis_a_A": 5.242,
+    "hzdr_c_A": "",
+    "jarvis_c_A": "",
+    "band_offset": -4,
+    "hzdr_bands": 1,
+    "jarvis_bands": 1,
+    "matched": 1,
+    "type_agree": 1,
+    "electron_count": 10.993,
+    "nelect": 11.0,
+    "dos_EF_per_atom": 1.9557,
+    "gamma_band": 4.609,
+    "plasma_eV": 5.52,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 2,
+        "jarvis_band": 6,
+        "spin": null,
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "Ba",
+    "status": "ok",
+    "jid": "JVASP-14604",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 229,
+    "hzdr_a_A": 5.022,
+    "jarvis_a_A": 4.916,
+    "hzdr_c_A": "",
+    "jarvis_c_A": "",
+    "band_offset": -4,
+    "hzdr_bands": 2,
+    "jarvis_bands": 2,
+    "matched": 2,
+    "type_agree": 1,
+    "electron_count": 10.02,
+    "nelect": 10.0,
+    "dos_EF_per_atom": 1.2662,
+    "gamma_band": 2.984,
+    "plasma_eV": 2.938,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 1,
+        "jarvis_band": 5,
+        "spin": null,
+        "type_match": false
+      },
+      {
+        "hzdr_band": 2,
+        "jarvis_band": 6,
+        "spin": null,
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "Ta",
+    "status": "ok",
+    "jid": "JVASP-14750",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 229,
+    "hzdr_a_A": 3.302,
+    "jarvis_a_A": 3.312,
+    "hzdr_c_A": "",
+    "jarvis_c_A": "",
+    "band_offset": -3,
+    "hzdr_bands": 2,
+    "jarvis_bands": 2,
+    "matched": 2,
+    "type_agree": 2,
+    "electron_count": 11.017,
+    "nelect": 11.0,
+    "dos_EF_per_atom": 1.2996,
+    "gamma_band": 3.063,
+    "plasma_eV": 8.987,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 2,
+        "jarvis_band": 5,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 3,
+        "jarvis_band": 6,
+        "spin": null,
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "W",
+    "status": "ok",
+    "jid": "JVASP-1044",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 229,
+    "hzdr_a_A": 3.164,
+    "jarvis_a_A": 3.185,
+    "hzdr_c_A": "",
+    "jarvis_c_A": "",
+    "band_offset": -3,
+    "hzdr_bands": 2,
+    "jarvis_bands": 3,
+    "matched": 2,
+    "type_agree": 2,
+    "electron_count": 11.993,
+    "nelect": 12.0,
+    "dos_EF_per_atom": 0.4637,
+    "gamma_band": 1.093,
+    "plasma_eV": 7.727,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 3,
+        "jarvis_band": 6,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 4,
+        "jarvis_band": 7,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": null,
+        "jarvis_band": 8,
+        "spin": null
+      }
+    ]
+  },
+  {
+    "folder": "Au",
+    "status": "ok",
+    "jid": "JVASP-825",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 225,
+    "hzdr_a_A": 4.08,
+    "jarvis_a_A": 4.153,
+    "hzdr_c_A": "",
+    "jarvis_c_A": "",
+    "band_offset": 0,
+    "hzdr_bands": 1,
+    "jarvis_bands": 1,
+    "matched": 1,
+    "type_agree": 1,
+    "electron_count": 11.016,
+    "nelect": 11.0,
+    "dos_EF_per_atom": 0.2972,
+    "gamma_band": 0.7,
+    "plasma_eV": 8.758,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 6,
+        "jarvis_band": 6,
+        "spin": null,
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "In_tet",
+    "status": "ok",
+    "jid": null,
+    "source": null,
+    "spacegroup": 139,
+    "hzdr_a_A": 4.556,
+    "jarvis_a_A": 3.295,
+    "hzdr_c_A": 4.932,
+    "jarvis_c_A": 5.07,
+    "band_offset": 6,
+    "hzdr_bands": 2,
+    "jarvis_bands": 2,
+    "matched": 2,
+    "type_agree": 2,
+    "electron_count": 13.003,
+    "nelect": 13.0,
+    "dos_EF_per_atom": 0.4414,
+    "gamma_band": 1.04,
+    "plasma_eV": 9.701,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 13,
+        "jarvis_band": 7,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 14,
+        "jarvis_band": 8,
+        "spin": null,
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "Ir",
+    "status": "ok",
+    "jid": "JVASP-901",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 225,
+    "hzdr_a_A": 3.837,
+    "jarvis_a_A": 3.884,
+    "hzdr_c_A": "",
+    "jarvis_c_A": "",
+    "band_offset": 0,
+    "hzdr_bands": 3,
+    "jarvis_bands": 4,
+    "matched": 3,
+    "type_agree": 3,
+    "electron_count": 8.997,
+    "nelect": 9.0,
+    "dos_EF_per_atom": 0.9489,
+    "gamma_band": 2.236,
+    "plasma_eV": 10.357,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": null,
+        "jarvis_band": 3,
+        "spin": null
+      },
+      {
+        "hzdr_band": 4,
+        "jarvis_band": 4,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 5,
+        "jarvis_band": 5,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 6,
+        "jarvis_band": 6,
+        "spin": null,
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "Pb",
+    "status": "ok",
+    "jid": "JVASP-17723",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 225,
+    "hzdr_a_A": 4.948,
+    "jarvis_a_A": 5.013,
+    "hzdr_c_A": "",
+    "jarvis_c_A": "",
+    "band_offset": 0,
+    "hzdr_bands": 2,
+    "jarvis_bands": 2,
+    "matched": 2,
+    "type_agree": 1,
+    "electron_count": 14.001,
+    "nelect": 14.0,
+    "dos_EF_per_atom": 0.5271,
+    "gamma_band": 1.242,
+    "plasma_eV": 8.949,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 7,
+        "jarvis_band": 7,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 8,
+        "jarvis_band": 8,
+        "spin": null,
+        "type_match": false
+      }
+    ]
+  },
+  {
+    "folder": "Pd",
+    "status": "ok",
+    "jid": "JVASP-78335",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 225,
+    "hzdr_a_A": 3.889,
+    "jarvis_a_A": 3.938,
+    "hzdr_c_A": "",
+    "jarvis_c_A": "",
+    "band_offset": 0,
+    "hzdr_bands": 3,
+    "jarvis_bands": 3,
+    "matched": 3,
+    "type_agree": 3,
+    "electron_count": 10.068,
+    "nelect": 10.0,
+    "dos_EF_per_atom": 2.3878,
+    "gamma_band": 5.627,
+    "plasma_eV": 6.935,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 4,
+        "jarvis_band": 4,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 5,
+        "jarvis_band": 5,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 6,
+        "jarvis_band": 6,
+        "spin": null,
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "Pt",
+    "status": "ok",
+    "jid": "JVASP-14607",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 225,
+    "hzdr_a_A": 3.92,
+    "jarvis_a_A": 3.977,
+    "hzdr_c_A": "",
+    "jarvis_c_A": "",
+    "band_offset": 0,
+    "hzdr_bands": 3,
+    "jarvis_bands": 3,
+    "matched": 3,
+    "type_agree": 3,
+    "electron_count": 10.022,
+    "nelect": 10.0,
+    "dos_EF_per_atom": 2.2211,
+    "gamma_band": 5.234,
+    "plasma_eV": 8.404,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 4,
+        "jarvis_band": 4,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 5,
+        "jarvis_band": 5,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 6,
+        "jarvis_band": 6,
+        "spin": null,
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "Rh",
+    "status": "ok",
+    "jid": "JVASP-14817",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 225,
+    "hzdr_a_A": 3.805,
+    "jarvis_a_A": 3.832,
+    "hzdr_c_A": "",
+    "jarvis_c_A": "",
+    "band_offset": -3,
+    "hzdr_bands": 4,
+    "jarvis_bands": 4,
+    "matched": 4,
+    "type_agree": 4,
+    "electron_count": 14.996,
+    "nelect": 15.0,
+    "dos_EF_per_atom": 1.343,
+    "gamma_band": 3.165,
+    "plasma_eV": 9.714,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 3,
+        "jarvis_band": 6,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 4,
+        "jarvis_band": 7,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 5,
+        "jarvis_band": 8,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 6,
+        "jarvis_band": 9,
+        "spin": null,
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "Tc_fcc",
+    "status": "ok",
+    "jid": "JVASP-25348",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 225,
+    "hzdr_a_A": 3.81,
+    "jarvis_a_A": 3.874,
+    "hzdr_c_A": "",
+    "jarvis_c_A": "",
+    "band_offset": -3,
+    "hzdr_bands": 3,
+    "jarvis_bands": 3,
+    "matched": 3,
+    "type_agree": 2,
+    "electron_count": 12.998,
+    "nelect": 13.0,
+    "dos_EF_per_atom": 1.2108,
+    "gamma_band": 2.853,
+    "plasma_eV": 10.37,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 3,
+        "jarvis_band": 6,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 4,
+        "jarvis_band": 7,
+        "spin": null,
+        "type_match": false
+      },
+      {
+        "hzdr_band": 5,
+        "jarvis_band": 8,
+        "spin": null,
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "Tc_hcp",
+    "status": "ok",
+    "jid": "JVASP-1020",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 194,
+    "hzdr_a_A": 2.736,
+    "jarvis_a_A": 2.757,
+    "hzdr_c_A": 4.387,
+    "jarvis_c_A": 4.4,
+    "band_offset": -6,
+    "hzdr_bands": 6,
+    "jarvis_bands": 5,
+    "matched": 5,
+    "type_agree": 4,
+    "electron_count": 26.011,
+    "nelect": 26.0,
+    "dos_EF_per_atom": 0.9672,
+    "gamma_band": 2.279,
+    "plasma_eV": 7.74,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 5,
+        "jarvis_band": null,
+        "spin": null
+      },
+      {
+        "hzdr_band": 6,
+        "jarvis_band": 12,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 7,
+        "jarvis_band": 13,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 8,
+        "jarvis_band": 14,
+        "spin": null,
+        "type_match": false
+      },
+      {
+        "hzdr_band": 9,
+        "jarvis_band": 15,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 10,
+        "jarvis_band": 16,
+        "spin": null,
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "Hf",
+    "status": "ok",
+    "jid": "JVASP-14590",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 194,
+    "hzdr_a_A": 3.196,
+    "jarvis_a_A": 3.18,
+    "hzdr_c_A": 5.059,
+    "jarvis_c_A": 5.033,
+    "band_offset": -6,
+    "hzdr_bands": 4,
+    "jarvis_bands": 4,
+    "matched": 4,
+    "type_agree": 4,
+    "electron_count": 19.964,
+    "nelect": 20.0,
+    "dos_EF_per_atom": 0.7004,
+    "gamma_band": 1.651,
+    "plasma_eV": 3.859,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 3,
+        "jarvis_band": 9,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 4,
+        "jarvis_band": 10,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 5,
+        "jarvis_band": 11,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 6,
+        "jarvis_band": 12,
+        "spin": null,
+        "type_match": true
+      }
+    ]
+  },
+  {
+    "folder": "Os",
+    "status": "ok",
+    "jid": "JVASP-952",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 194,
+    "hzdr_a_A": 3.646,
+    "jarvis_a_A": 2.768,
+    "hzdr_c_A": 5.731,
+    "jarvis_c_A": 4.368,
+    "band_offset": -5,
+    "hzdr_bands": 3,
+    "jarvis_bands": 4,
+    "matched": 3,
+    "type_agree": 1,
+    "electron_count": 28.0,
+    "nelect": 28.0,
+    "dos_EF_per_atom": 0.6403,
+    "gamma_band": 1.509,
+    "plasma_eV": 8.332,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 8,
+        "jarvis_band": 13,
+        "spin": null,
+        "type_match": false
+      },
+      {
+        "hzdr_band": 9,
+        "jarvis_band": 14,
+        "spin": null,
+        "type_match": false
+      },
+      {
+        "hzdr_band": 10,
+        "jarvis_band": 15,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": null,
+        "jarvis_band": 16,
+        "spin": null
+      }
+    ]
+  },
+  {
+    "folder": "Re",
+    "status": "ok",
+    "jid": "JVASP-981",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 194,
+    "hzdr_a_A": 3.646,
+    "jarvis_a_A": 2.787,
+    "hzdr_c_A": 5.731,
+    "jarvis_c_A": 4.489,
+    "band_offset": -6,
+    "hzdr_bands": 5,
+    "jarvis_bands": 6,
+    "matched": 5,
+    "type_agree": 3,
+    "electron_count": 26.009,
+    "nelect": 26.0,
+    "dos_EF_per_atom": 0.7888,
+    "gamma_band": 1.859,
+    "plasma_eV": 7.58,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 5,
+        "jarvis_band": 11,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 6,
+        "jarvis_band": 12,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 7,
+        "jarvis_band": 13,
+        "spin": null,
+        "type_match": false
+      },
+      {
+        "hzdr_band": 8,
+        "jarvis_band": 14,
+        "spin": null,
+        "type_match": false
+      },
+      {
+        "hzdr_band": 9,
+        "jarvis_band": 15,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": null,
+        "jarvis_band": 16,
+        "spin": null
+      }
+    ]
+  },
+  {
+    "folder": "Sn",
+    "status": "ok",
+    "jid": "JVASP-14823",
+    "source": "OPT-LOPTICS",
+    "spacegroup": 141,
+    "hzdr_a_A": 5.831,
+    "jarvis_a_A": 5.955,
+    "hzdr_c_A": 3.181,
+    "jarvis_c_A": 3.222,
+    "band_offset": 12,
+    "hzdr_bands": 7,
+    "jarvis_bands": 4,
+    "matched": 4,
+    "type_agree": 4,
+    "electron_count": 28.006,
+    "nelect": 28.0,
+    "dos_EF_per_atom": 0.5141,
+    "gamma_band": 1.211,
+    "plasma_eV": 8.67,
+    "note": "",
+    "pairs": [
+      {
+        "hzdr_band": 25,
+        "jarvis_band": 13,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 26,
+        "jarvis_band": 14,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 27,
+        "jarvis_band": 15,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 28,
+        "jarvis_band": 16,
+        "spin": null,
+        "type_match": true
+      },
+      {
+        "hzdr_band": 29,
+        "jarvis_band": null,
+        "spin": null
+      },
+      {
+        "hzdr_band": 30,
+        "jarvis_band": null,
+        "spin": null
+      },
+      {
+        "hzdr_band": 31,
+        "jarvis_band": null,
+        "spin": null
+      }
+    ]
+  }
+]
