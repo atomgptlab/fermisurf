@@ -22,7 +22,8 @@ KKR Fermi surfaces of the HZDR Fermi Surface Explorer
   - `match_jids.py`: picks a JARVIS ID for each HZDR element and writes
     `jid_map.json`.
   - `run_all.py`: downloads the JARVIS raw VASP files and runs
-    `per_band_fermi.py` (IFermi + BoltzTraP2 interpolation) for every element.
+    `per_band_fermi.py` (BoltzTraP2 interpolation + `fermisurf/core.py`) for
+    every element.
   - `compare.py`: matches bands to HZDR and writes the comparison tables.
 
 HZDR images are not redistributed (CC BY-NC-ND 4.0). Run `scrape_hzdr.py` to
@@ -41,6 +42,7 @@ The scripts expect sibling folders next to the directory that holds them:
   jarvis_fermisurf/   # output of run_all.py (this repo's results/)
 ```
 
-Requirements: ifermi 0.3.8, BoltzTraP2, pymatgen, jarvis-tools, scipy,
-scikit-image, spglib, matplotlib (<3.9 API: `cm.get_cmap`), trimesh.
+Requirements: BoltzTraP2, ase, jarvis-tools, scipy, scikit-image, spglib,
+matplotlib, plotly (see `../requirements.txt`). IFermi and pymatgen are no
+longer needed.
 Peak memory is about 4–6 GB per element with `--window 1.5`.

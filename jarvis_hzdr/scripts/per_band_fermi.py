@@ -24,28 +24,22 @@ Totals: N(E_F), Sommerfeld gamma (bare band value), plasma energy.
 """
 
 import argparse
-import multiprocessing.sharedctypes  # noqa: F401  (IFermi uses it unimported)
 import json
 from math import gcd
 from pathlib import Path
 
-import matplotlib
 import numpy as np
 import spglib
 from scipy import ndimage
 from skimage import measure
 
-matplotlib.use("Agg")
-import matplotlib.pyplot as plt  # noqa: E402
-import ifermi.plot as _ifplot  # noqa: E402
-from ifermi.interpolate import FourierInterpolator  # noqa: E402
-from ifermi.plot import FermiSurfacePlotter  # noqa: E402
-from ifermi.surface import FermiSurface  # noqa: E402
-from pymatgen.electronic_structure.core import Spin  # noqa: E402
-from pymatgen.io.vasp.outputs import Vasprun  # noqa: E402
+try:  # standalone copy next to fermisurf_core.py
+    import fermisurf_core as fc
+except ImportError:  # inside the sk-fermisurf repo
+    import sys
 
-# IFermi 0.3.8 passes shrink= twice to fig.colorbar (matplotlib error)
-_ifplot._mpl_cbar_style.pop("shrink", None)
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+    from fermisurf import core as fc  # noqa: E402
 
 HBAR_JS = 1.054571817e-34
 HBAR_EVS = 6.582119569e-16
@@ -125,11 +119,10 @@ class BandField:
         return e.reshape(k.shape[:-1])
 
 
-def field_directions(structure):
+def field_directions(cell):
     """Cartesian unit vectors and lattice periods for 3 field directions."""
-    lat = structure.lattice.matrix
-    cell = (lat, structure.frac_coords, [s.specie.Z for s in structure])
-    ds = spglib.get_symmetry_dataset(cell, symprec=0.1)
+    lat = cell.lattice
+    ds = spglib.get_symmetry_dataset(cell.spglib_cell(), symprec=0.1)
     sg = ds.number
     A = lat.T  # columns = primitive real-space vectors
     conv = A @ np.linalg.inv(ds.transformation_matrix)
@@ -289,11 +282,8 @@ def surface_integrals(isos, degeneracy, vcell):
     """Band DOS at E_F (states/eV/cell) and isotropic plasma energy (eV)."""
     n_ef, wp = 0.0, np.zeros((3, 3))
     for iso in isos:
-        v = iso.vertices[iso.faces]
-        a = 0.5 * np.linalg.norm(
-            np.cross(v[:, 1] - v[:, 0], v[:, 2] - v[:, 0]), axis=1
-        )
-        vel = iso.properties
+        a = iso.face_area
+        vel = iso.face_velocity
         vn = np.linalg.norm(vel, axis=1)
         ok = vn > 1e3
         n_ef += np.sum(a[ok] / (HBAR_EVS * 1e10 * vn[ok]))
@@ -306,35 +296,120 @@ def surface_integrals(isos, degeneracy, vcell):
     return float(n_ef), float(hw), (HBAR_EVS**2 * wp2).tolist()
 
 
-def trim_bands(bs, window):
-    """Drop bands entirely outside E_F +- window; return (n_below, bs)."""
-    from pymatgen.electronic_structure.bandstructure import BandStructure
-
-    ef = bs.efermi
-    keep = set()
-    for b in bs.bands.values():
-        keep |= {
-            i
-            for i in range(len(b))
-            if b[i].min() < ef + window and b[i].max() > ef - window
-        }
-    lo, hi = min(keep), max(keep)
-    kfrac = np.array([k.frac_coords for k in bs.kpoints])
-    new = BandStructure(
-        kfrac,
-        {s: b[lo : hi + 1] for s, b in bs.bands.items()},
-        bs.lattice_rec,
-        ef,
-        structure=bs.structure,
-    )
-    return lo, new
-
-
 # ------------------------------------------------------------------ plots
-def save_mpl(plotter, fn, **kw):
-    plotter.get_plot(plot_type="matplotlib", **kw)
-    plt.savefig(fn, dpi=110, bbox_inches="tight")
-    plt.close("all")
+def periodic_labels(mask):
+    """Label connected components (6-connectivity) of a periodic grid."""
+    lab, n = ndimage.label(mask)
+    if n == 0:
+        return lab, 0
+    parent = np.arange(n + 1)
+
+    def find(i):
+        while parent[i] != i:
+            parent[i] = parent[parent[i]]
+            i = parent[i]
+        return i
+
+    for ax in range(3):
+        a = np.take(lab, 0, axis=ax).ravel()
+        b = np.take(lab, -1, axis=ax).ravel()
+        sel = (a > 0) & (b > 0)
+        for x, y in set(zip(a[sel].tolist(), b[sel].tolist())):
+            rx, ry = find(x), find(y)
+            if rx != ry:
+                parent[rx] = ry
+    roots = np.array([find(i) for i in range(n + 1)])
+    uniq = {r: k + 1 for k, r in enumerate(sorted(set(roots[1:].tolist())))}
+    remap = np.zeros(n + 1, dtype=np.int32)
+    for i in range(1, n + 1):
+        remap[i] = uniq[roots[i]]
+    return remap[lab], len(uniq)
+
+
+def euler_characteristic(x):
+    """Euler characteristic of the union of closed voxel cubes, periodic."""
+
+    def anyroll(shifts):
+        out = np.zeros_like(x)
+        for sh in shifts:
+            out |= np.roll(x, sh, axis=(0, 1, 2))
+        return int(out.sum())
+
+    o = (0, 1)
+    v = anyroll([(a, b, c) for a in o for b in o for c in o])
+    e = (
+        anyroll([(0, b, c) for b in o for c in o])
+        + anyroll([(a, 0, c) for a in o for c in o])
+        + anyroll([(a, b, 0) for a in o for b in o])
+    )
+    f = (
+        anyroll([(0, 0, c) for c in o])
+        + anyroll([(0, b, 0) for b in o])
+        + anyroll([(a, 0, 0) for a in o])
+    )
+    return v - e + f - int(x.sum())
+
+
+def wrap_rank(x):
+    """Number of independent lattice directions a periodic component spans
+    (0 = closed, 1 = tube/cylinder-like, 2 = slab, 3 = network)."""
+    _, c2 = periodic_labels(np.tile(x, (2, 2, 2)))
+    return int(round(np.log2(8 / max(c2, 1))))
+
+
+def sheet_topology(grid, level, rec, hs_points, tol=0.04, max_comp=24):
+    """Topology of one band's occupied (E < E_F) and empty regions.
+
+    For each periodic connected component: volume fraction, wrap rank
+    (0 closed pocket ... 3 open network), total genus of its boundary
+    surfaces (b - chi; chi: Euler characteristic of the solid region,
+    b: number of boundary surfaces), and for closed pockets the centre
+    mean) matched to the nearest labelled high-symmetry k-point.
+    """
+    inv = np.linalg.inv(rec)
+    bmin = min(np.linalg.norm(rec, axis=1))
+    n = np.array(grid.shape)
+    occ = grid < level
+    labs = {}
+    for side, mask in (("occupied", occ), ("empty", ~occ)):
+        labs[side] = periodic_labels(mask)
+    out = {}
+    for side, other in (("occupied", "empty"), ("empty", "occupied")):
+        lab, nc = labs[side]
+        olab = labs[other][0]
+        comps = []
+        sizes = np.bincount(lab.ravel())[1:]
+        for c in np.argsort(-sizes)[:max_comp] + 1:
+            x = lab == c
+            r = wrap_rank(x)
+            grown = x.copy()
+            for ax in range(3):
+                for sh in (1, -1):
+                    grown |= np.roll(x, sh, axis=ax)
+            nb = len(set(np.unique(olab[grown & ~x]).tolist()) - {0})
+            rec_c = {
+                "volume_fraction": float(x.mean()),
+                "wrap_rank": r,
+                # total genus of its boundary surfaces: sum g = b - chi
+                "genus": nb - euler_characteristic(x),
+                "n_boundary_surfaces": nb,
+                "centre": None,
+            }
+            if r == 0:
+                idx = np.argwhere(x) / n
+                cf = np.angle(np.exp(2j * np.pi * idx).mean(axis=0))
+                cc = (cf / (2 * np.pi)) @ rec
+                best, name = 1e9, "general"
+                for lab_k, pt in hs_points:
+                    d = (cc - pt) @ inv
+                    d = (d - np.round(d)) @ rec
+                    dn = float(np.linalg.norm(d))
+                    if dn < best:
+                        best, name = dn, lab_k
+                rec_c["centre"] = name if best <= tol * bmin else "general"
+            comps.append(rec_c)
+        out[side] = {"n_components": nc, "components": comps}
+    return out
 
 
 # ------------------------------------------------------------------- main
@@ -361,103 +436,58 @@ def main():
     a = ap.parse_args()
     a.out_dir.mkdir(parents=True, exist_ok=True)
 
-    vr = Vasprun(a.vasprun, parse_potcar_file=False)
-    bs = vr.get_band_structure()
+    cell, kpts, eig, ef, info = fc.read_vasprun(a.vasprun)
     # keep only bands within +-window of E_F (memory); lo = bands below
-    lo, bs = trim_bands(bs, a.window)
-    dense, vel = FourierInterpolator(bs).interpolate_bands(
-        a.interpolation_factor, return_velocities=True
-    )
-    kfrac = np.array([k.frac_coords for k in dense.kpoints])
-    n = np.array([len(np.unique(np.round(kfrac[:, i], 6))) for i in range(3)])
-    # Metrics use the reciprocal-cell surface: IFermi 0.3.8's Wigner-Seitz
-    # mode drops whole sheets for some meshes (e.g. the Li/Na/K sphere).
-    fs = FermiSurface.from_band_structure(
-        dense,
-        wigner_seitz=False,
-        property_data=vel,
-        property_kpoints=kfrac,
-        calculate_dimensionality=True,
-    )
-    fs_ws = FermiSurface.from_band_structure(
-        dense,
-        wigner_seitz=True,
-        property_data=vel,
-        property_kpoints=kfrac,
-    )
-
-    def band_areas(f):
-        return {
-            (s, i.band_idx): 0.0
-            for s in f.isosurfaces
-            for i in f.isosurfaces[s]
-        } | {
-            (s, b): sum(i.area for i in f.isosurfaces[s] if i.band_idx == b)
-            for s in f.isosurfaces
-            for b in {i.band_idx for i in f.isosurfaces[s]}
-        }
-
-    ar, aw = band_areas(fs), band_areas(fs_ws)
-    ws_ok = set(ar) == set(aw) and all(
-        abs(aw[k] - ar[k]) <= 0.02 * max(ar[k], 1e-9) for k in ar
-    )
-    fs_plot = fs_ws if ws_ok else fs
-    spins = list(fs.isosurfaces) if a.spin == "both" else [Spin.up]
-    degeneracy = 2 if len(spins) == 1 else 1
-    spin_pol = len(spins) > 1
-    rec = dense.lattice_rec.matrix  # rows, includes 2*pi
-    vcell = dense.structure.volume
-    natoms = len(dense.structure)
-    ef = dense.efermi
-    sg, dirs = field_directions(dense.structure)
+    lo, eig = fc.trim_bands(eig, ef, a.window)
+    if a.spin == "up":
+        eig = eig[:1]
+    grids, vels = fc.interpolate(cell, kpts, eig, a.interpolation_factor)
+    n = np.array(grids[0].shape[1:])
+    degeneracy = 2 if len(eig) == 1 else 1
+    spin_pol = len(eig) > 1
+    rec = cell.reciprocal  # rows, includes 2*pi
+    vcell = cell.volume
+    natoms = len(cell.symbols)
+    bz_volume = float(abs(np.linalg.det(rec)))
+    sg, dirs = field_directions(cell)
+    hs_points, hs_canon = fc.high_symmetry_points(cell)
+    ws = fc.WignerSeitz(rec)
+    labels = [(k, c) for k, c in hs_canon if ws.contains(c[None], 1e-4)[0]]
 
     out = {
         "vasprun": str(Path(a.vasprun).resolve()),
         "element": a.element,
         "spacegroup": sg,
         "natoms": natoms,
-        "lattice_abc_A": list(dense.structure.lattice.abc),
-        "potcar": vr.potcar_symbols,
-        "nelect": vr.parameters.get("NELECT"),
-        "ispin_file": len(fs.isosurfaces),
+        "lattice_abc_A": cell.abc,
+        "potcar": info["potcar"],
+        "nelect": info["nelect"],
+        "ispin_file": info["ispin"],
         "spin_mode": a.spin,
         "efermi_eV": ef,
         "bands_below_window": lo,
         "interpolation_factor": a.interpolation_factor,
         "mesh": n.tolist(),
-        "bz_volume_A3": dense.lattice_rec.volume,
+        "bz_volume_A3": bz_volume,
         "dhva_directions": list(dirs),
-        "ws_cell_plots": ws_ok,
+        "ws_cell_plots": True,
+        "code": "fermisurf_core",
         "bands": [],
     }
 
-    plotter = FermiSurfacePlotter(fs_plot)
-    if not a.no_plots:
-        sp = None if spin_pol else spins[0]
-        save_mpl(
-            plotter,
-            a.out_dir / f"all_{a.element}.png",
-            spin=sp,
-            color_properties=False,
-        )
-        fs_dec = FermiSurface.from_band_structure(
-            dense, wigner_seitz=ws_ok, decimate_factor=0.3
-        )
-        FermiSurfacePlotter(fs_dec).get_plot(
-            plot_type="plotly", spin=sp
-        ).write_html(
-            a.out_dir / f"all_{a.element}.html", include_plotlyjs="cdn"
-        )
-
     total_e, n_tot, wp2_tot = 0.0, 0.0, np.zeros((3, 3))
-    for s in spins:
-        bands = dense.bands[s]
-        occ_all = (bands < ef).mean(axis=1)
+    all_sheets, html_sheets = [], []
+    for si, bands in enumerate(grids):
+        occ_all = (bands < ef).reshape(len(bands), -1).mean(axis=1)
         total_e += degeneracy * (occ_all.sum() + lo)
-        sfx = ("_spinup" if s == Spin.up else "_spindown") if spin_pol else ""
-        for idx in sorted({iso.band_idx for iso in fs.isosurfaces[s]}):
-            isos = [i for i in fs.isosurfaces[s] if i.band_idx == idx]
-            grid = band_grid(bands[idx], kfrac, n)
+        sfx = ("_spinup" if si == 0 else "_spindown") if spin_pol else ""
+        for idx in range(len(bands)):
+            grid = bands[idx]
+            if not grid.min() < ef < grid.max():
+                continue
+            surf = fc.isosurface(grid, ef, rec, vels[si][idx])
+            if not len(surf.faces):
+                continue
             occ = float(occ_all[idx])
             occ_mask = grid < ef
             n_occ = periodic_components(occ_mask)
@@ -474,35 +504,27 @@ def main():
                 typ, how = "hole", "topology"
             else:
                 typ, how = ("electron" if dS > 0 else "hole"), "dArea/dE"
-            vnorm = np.concatenate([i.properties_norms for i in isos])
-            areas = np.array([i.area for i in isos])
-            vmean = float(
-                np.average(
-                    [i.average_properties(norm=True) for i in isos],
-                    weights=areas,
-                )
-            )
-            nb, hw, wp2 = surface_integrals(isos, degeneracy, vcell)
+            vnorm = np.linalg.norm(surf.face_velocity, axis=1)
+            vmean = float(np.average(vnorm, weights=surf.face_area))
+            nb, hw, wp2 = surface_integrals([surf], degeneracy, vcell)
             n_tot += nb
             wp2_tot += np.array(wp2)
             rec_b = {
                 "band": idx + lo + 1,
-                "spin": (
-                    ("up" if s == Spin.up else "down") if spin_pol else None
-                ),
+                "spin": (("up" if si == 0 else "down") if spin_pol else None),
                 "type": typ,
                 "type_rule": how,
                 "occupied_fraction": occ,
                 "electrons": degeneracy * occ,
                 "holes": degeneracy * (1 - occ),
-                "fs_volume_A3": occ * dense.lattice_rec.volume,
-                "area_A2": float(areas.sum()),
+                "fs_volume_A3": occ * bz_volume,
+                "area_A2": surf.area,
                 "dArea_dE_A2_per_eV": dS,
                 "n_occupied_regions": n_occ,
                 "n_empty_regions": n_emp,
                 "occupied_percolates": bool(occ_perc),
                 "empty_percolates": bool(emp_perc),
-                "n_sheet_pieces_in_cell": len(isos),
+                "n_sheet_pieces_in_cell": surf.n_pieces(),
                 "dos_states_eV_cell": nb,
                 "plasma_eV": hw,
                 "vF_mean_ms": vmean,
@@ -513,6 +535,10 @@ def main():
                     float(vnorm.max() / AU_VELOCITY),
                 ],
             }
+            try:
+                rec_b["topology"] = sheet_topology(grid, ef, rec, hs_points)
+            except Exception as e:  # noqa: BLE001
+                rec_b["topology_error"] = repr(e)
             if not a.no_dhva:
                 rec_b["dhva"] = dhva(BandField(grid, rec), ef, rec, dirs)
             out["bands"].append(rec_b)
@@ -527,12 +553,33 @@ def main():
 
             if a.no_plots:
                 continue
+            col = fc.BAND_COLORS[len(all_sheets) % len(fc.BAND_COLORS)]
+            tri, vn = fc.ws_isosurface(grid, ef, rec, ws, vels[si][idx])
+            all_sheets.append((tri, None, col))
             stem = a.out_dir / f"band{idx + lo + 1}_{a.element}{sfx}"
-            kw = dict(spin=s, plot_index={s: [idx]})
-            save_mpl(plotter, f"{stem}.png", color_properties=False, **kw)
-            save_mpl(
-                plotter, f"{stem}_velocity.png", color_properties=True, **kw
+            fc.plot_png(f"{stem}.png", [(tri, None, col)], ws, labels)
+            fc.plot_png(
+                f"{stem}_velocity.png",
+                [(tri, vn, col)],
+                ws,
+                labels,
+                color_velocity=True,
             )
+            tri_c, _ = fc.ws_isosurface(grid, ef, rec, ws, step=2)
+            html_sheets.append((tri_c, f"band {idx + lo + 1}{sfx}", col))
+
+    if not a.no_plots and all_sheets:
+        fc.plot_png(a.out_dir / f"all_{a.element}.png", all_sheets, ws, labels)
+        try:
+            fc.plot_html(
+                a.out_dir / f"all_{a.element}.html",
+                html_sheets,
+                ws,
+                labels,
+                title=a.element,
+            )
+        except ImportError:
+            pass
 
     hw_tot = HBAR_EVS * np.sqrt(
         max(np.trace(np.array(wp2_tot) / HBAR_EVS**2) / 3, 0.0)

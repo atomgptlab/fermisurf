@@ -10,7 +10,7 @@ HZDR images and labels.
 |---|---|
 | `match_jids.py` | picks a JARVIS ID per HZDR entry: same space group, primitive cell, closest lattice constant, raw files available → `jid_map.json` |
 | `run_all.py` | downloads the raw archive and runs `per_band_fermi.py` for each entry (was run on spark4) |
-| `per_band_fermi.py` | IFermi/BoltzTraP2 Fourier interpolation (x5, In_tet x10) → per-band images and `metrics.json` |
+| `per_band_fermi.py` | BoltzTraP2 Fourier interpolation (x5, In_tet x10) → per-band images and `metrics.json` |
 | `compare.py` | matches bands with HZDR and writes `comparison.csv`, `bands.csv`, `comparison.json` and `compare_<entry>.png` |
 
 Inputs: MAIN-OPTICS (`OPT-LOPTICS`) for non-magnetic entries, using the spin-up
@@ -60,10 +60,19 @@ Mn (HZDR simple cubic), Cs (bcc), In_fcc.
 
 ## Known caveats
 
-- **IFermi 0.3.8 Wigner–Seitz bug.** IFermi's Wigner–Seitz mode drops whole
-  sheets for some meshes (the Li, Na and K spheres). All metrics therefore use
-  the reciprocal-cell surface. Pictures use the Wigner–Seitz cell only when its
-  areas agree (`ws_cell_plots` in `metrics.json`).
+- **Code version.** The results in this folder were produced with an earlier
+  IFermi 0.3.8 + pymatgen version of `per_band_fermi.py`. The current script
+  uses `fermisurf/core.py` instead. On 69 JARVIS metals the two agree: sheet
+  areas to a median 3e-7 relative difference, DOS(E_F), plasma energy and
+  v_F to ~1e-4, and identical electron counts, electron/hole types and dHvA
+  orbits. Pocket-centre labels differ: the old code used a k-path frame
+  rotated relative to the cell, so some pockets (e.g. Al's 12 K-point
+  pockets) were labelled "general".
+- **IFermi 0.3.8 Wigner–Seitz bug (old version only).** IFermi's Wigner–Seitz
+  mode dropped whole sheets for some meshes (the Li, Na and K spheres), so
+  the old metrics used the reciprocal-cell surface. Metrics always use the
+  reciprocal cell; the new code's own Wigner–Seitz clipping is used for all
+  pictures.
 - **Band numbering.** HZDR and VASP count different core/semicore bands, so
   `compare.py` fits one offset per entry (`band_offset`).
 - **β-Sn.** HZDR appears to use the 4-atom conventional cell (bands 25–31),

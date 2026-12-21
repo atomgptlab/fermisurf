@@ -2,7 +2,9 @@ numpy
 scipy
 scikit-image
 plotly
-pymatgen
-ifermi
+spglib
+ase
+BoltzTraP2
+matplotlib
 jarvis-tools
 # SlakoNet route also needs: slakonet, torch

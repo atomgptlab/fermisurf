@@ -12,9 +12,9 @@ import json
 import sys
 from pathlib import Path
 
-from jarvis.core.atoms import Atoms
+import numpy as np
+import spglib
 from jarvis.db.figshare import data
-from pymatgen.symmetry.analyzer import SpacegroupAnalyzer
 
 HERE = Path(__file__).resolve().parent
 HZDR = HERE.parent / "hzdr_fermisurf" / "index.json"
@@ -69,17 +69,22 @@ def main():
             jid = e["jid"]
             if not all(jid in have[k] for k in need):
                 continue
-            st = Atoms.from_dict(e["atoms"]).pymatgen_converter()
-            sga = SpacegroupAnalyzer(st, symprec=0.1)
-            sg = sga.get_space_group_number()
-            conv = sga.get_conventional_standard_structure().lattice
+            at = e["atoms"]
+            lm = np.array(at["lattice_mat"], dtype=float)
+            pos = np.array(at["coords"], dtype=float)
+            if at.get("cartesian"):
+                pos = pos @ np.linalg.inv(lm)
+            kinds = sorted(set(at["elements"]))
+            zs = [kinds.index(x) + 1 for x in at["elements"]]
+            ds = spglib.get_symmetry_dataset((lm, pos, zs), symprec=0.1)
+            conv = np.linalg.norm(np.asarray(ds.std_lattice), axis=1)
             cands.append(
                 dict(
                     jid=jid,
-                    sg=sg,
-                    a=conv.a,
-                    c=conv.c,
-                    natoms=len(st),
+                    sg=int(ds.number),
+                    a=float(conv[0]),
+                    c=float(conv[2]),
+                    natoms=len(at["elements"]),
                     ef=e.get("formation_energy_peratom"),
                     optb88vdw_bandgap=e.get("optb88vdw_bandgap"),
                     magmom=e.get("magmom_oszicar"),

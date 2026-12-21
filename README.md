@@ -7,13 +7,14 @@ no credentials, just standalone Python scripts.
 - **SlakoNet** (Slater-Koster tight binding): sample band energies on a full Brillouin-
   zone grid with a SlakoNet model, then marching-cubes the E = E_F isosurface of every
   band that crosses the Fermi level.
-- **VASP**: read a uniform-mesh `vasprun.xml`, Fourier-interpolate, and extract the
-  Fermi surface with [IFermi](https://fermisurfaces.github.io/IFermi/).
+- **VASP**: read a `vasprun.xml`, Fourier-interpolate with BoltzTraP2, and extract the
+  Fermi surface inside the Wigner-Seitz Brillouin zone with our own code
+  (`fermisurf/core.py`). No IFermi or pymatgen.
 
 ## Install
 
 ```bash
-pip install -r requirements.txt     # numpy scipy scikit-image plotly pymatgen ifermi jarvis-tools
+pip install -r requirements.txt     # numpy scipy scikit-image spglib ase BoltzTraP2 matplotlib plotly jarvis-tools
 # SlakoNet route additionally needs the `slakonet` package + torch
 ```
 
@@ -39,7 +40,7 @@ Two notebooks walk through the full workflow:
 - [`examples/slakonet_fermi_surface.ipynb`](examples/slakonet_fermi_surface.ipynb) -
   SlakoNet tight-binding surfaces for Al, Nb, Mg, Ti (runs out of the box).
 - [`examples/jarvis_dft_fermi_surface.ipynb`](examples/jarvis_dft_fermi_surface.ipynb) -
-  the quantitative DFT route: a JARVIS-DFT structure + a static VASP run -> IFermi.
+  the quantitative DFT route: a JARVIS-DFT structure + a VASP run -> `fermisurf.vasp_fermi`.
 
 The Fermi level is set from band filling (valence-electron count), self-consistently
 with the eigenvalue spectrum.
@@ -88,7 +89,8 @@ Fourier interpolation density.
 |---|---|
 | `fermisurf/isosurface.py` | marching-cubes isosurface extraction + Plotly 3D rendering (shared) |
 | `fermisurf/slakonet_fermi.py` | SlakoNet band energies on a BZ grid + CLI |
-| `fermisurf/vasp_fermi.py` | VASP Fermi surface via IFermi + CLI |
+| `fermisurf/core.py` | vasprun.xml parser, BoltzTraP2 interpolation, Wigner-Seitz cell + triangle clipping, high-symmetry points, PNG/HTML plotting |
+| `fermisurf/vasp_fermi.py` | VASP Fermi surface (uses `core.py`) + CLI |
 
 The SlakoNet energies/Fermi level come from the model; the scripts handle the k-grid,
 isosurface extraction, reciprocal-space mapping, and plotting.
