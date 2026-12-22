@@ -5,7 +5,7 @@ Fourier-interpolates the bands near the Fermi level with BoltzTraP2,
 extracts every Fermi sheet inside the first Brillouin zone and computes
 the density of states, plasma energy, Fermi velocity, electron/hole
 character, de Haas-van Alphen orbits and sheet topology. This is the code
-behind the FermiDB database (https://atomgpt.org/fermisurf).
+behind the FermisurfDB database (https://atomgpt.org/fermisurf).
 """
 
 __version__ = "0.1.0"

@@ -6,7 +6,7 @@
 The raw VASP files of JARVIS-DFT are published on figshare; their index is
 read with jarvis-tools (``pip install jarvis-tools``). The linear-optics
 run (OPT-LOPTICS) is used when available, else the self-consistent run
-(DFT-SCF), as in FermiDB.
+(DFT-SCF), as in FermisurfDB.
 """
 
 import io

@@ -56,7 +56,7 @@ def _run(a, vasprun):
 def _analyze(argv):
     ap = argparse.ArgumentParser(
         prog="fermisurf analyze",
-        description="Per-band Fermi surfaces and descriptors (FermiDB "
+        description="Per-band Fermi surfaces and descriptors (FermisurfDB "
         "workflow) from a VASP vasprun.xml.",
     )
     ap.add_argument("vasprun", help="path to vasprun.xml (or .xml.gz)")

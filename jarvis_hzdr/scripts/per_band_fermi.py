@@ -3,7 +3,7 @@
     python per_band_fermi.py --vasprun vasprun.xml --element Al --out-dir Al
 
 The analysis code now lives in the package (fermisurf/analysis.py); this
-script keeps the command line used to build FermiDB working.
+script keeps the command line used to build FermisurfDB working.
 """
 
 import argparse

@@ -1,6 +1,6 @@
 """Per-band Fermi surfaces and quantitative Fermi-surface descriptors.
 
-This is the workflow used to build FermiDB. For a VASP ``vasprun.xml`` it
+This is the workflow used to build FermisurfDB. For a VASP ``vasprun.xml`` it
 interpolates the bands near E_F, extracts every Fermi sheet and computes,
 per band and spin channel:
 

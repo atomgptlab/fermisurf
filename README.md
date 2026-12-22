@@ -2,13 +2,16 @@
 
 First-principles Fermi surfaces and Fermi-surface descriptors from VASP
 calculations (or SlakoNet tight-binding models). `fermisurf` is the code
-behind **FermiDB**, a database of Fermi surfaces for about 40,000 metals
-from JARVIS-DFT, which can be explored at
-[atomgpt.org/fermisurf](https://atomgpt.org/fermisurf).
+behind **FermisurfDB**, a database of Fermi surfaces for about 40,000 metals
+from the JARVIS-DFT database [1-3], which can be explored at
+[atomgpt.org/fermisurf](https://atomgpt.org/fermisurf). The Fermi-surface
+app is part of [AtomGPT.org](https://atomgpt.org), an open-access platform
+that hosts web apps, machine-learning models and AI agents for materials
+design [4, 5].
 
-![FermiDB Fermi surfaces](https://raw.githubusercontent.com/atomgptlab/fermisurf/main/docs/fermidb_gallery.png)
+![FermisurfDB Fermi surfaces](https://raw.githubusercontent.com/atomgptlab/fermisurf/main/docs/fermidb_gallery.png)
 
-*Fermi surfaces from FermiDB, computed with `fermisurf`. Each sheet is light
+*Fermi surfaces from FermisurfDB, computed with `fermisurf`. Each sheet is light
 on the side facing empty states and dark on the occupied side.*
 
 For a VASP `vasprun.xml`, or simply a JARVIS-DFT ID, it
@@ -49,7 +52,7 @@ pytest
 ## Quick start: Fermi surface from a JARVIS ID
 
 Give a JARVIS-DFT ID; `fermisurf` downloads the `vasprun.xml` of its
-calculation from the JARVIS figshare archive and computes everything
+calculation from the JARVIS-DFT [1-3] figshare archive and computes everything
 (needs `pip install "fermisurf[all]"`):
 
 ```bash
@@ -149,7 +152,7 @@ accurate than the VASP route.
 | Path | Content |
 |---|---|
 | `fermisurf/core.py` | vasprun parser, BoltzTraP2 interpolation, Wigner-Seitz clipping, high-symmetry points, PNG/HTML plotting |
-| `fermisurf/analysis.py` | per-band descriptors, electron/hole rule, dHvA orbits, topology (the FermiDB workflow) |
+| `fermisurf/analysis.py` | per-band descriptors, electron/hole rule, dHvA orbits, topology (the FermisurfDB workflow) |
 | `fermisurf/jarvis.py` | download JARVIS-DFT calculations by ID |
 | `fermisurf/cli.py` | `fermisurf` command |
 | `fermisurf/vasp_fermi.py`, `fermisurf/isosurface.py`, `fermisurf/slakonet_fermi.py` | interactive plots; SlakoNet route |
@@ -159,10 +162,35 @@ accurate than the VASP route.
 
 ## Citation
 
-If you use `fermisurf` or FermiDB, please cite:
+If you use `fermisurf` or FermisurfDB, please cite:
 
-S. Kwon and K. Choudhary, *FermiDB: A Large-Scale Database of
+S. Kwon and K. Choudhary, *FermisurfDB: A Large-Scale Database of
 First-Principles Fermi Surfaces Benchmarked Against Experiment* (2026).
+
+and, for JARVIS-DFT and AtomGPT.org, the references below.
+
+## References
+
+1. K. Choudhary et al., The joint automated repository for various integrated
+   simulations (JARVIS) for data-driven materials design,
+   *npj Comput. Mater.* **6**, 173 (2020).
+   [doi:10.1038/s41524-020-00440-1](https://doi.org/10.1038/s41524-020-00440-1)
+2. K. Choudhary et al., Computational screening of high-performance
+   optoelectronic materials using OptB88vdW and TB-mBJ formalisms,
+   *Sci. Data* **5**, 180082 (2018).
+   [doi:10.1038/sdata.2018.82](https://doi.org/10.1038/sdata.2018.82)
+3. K. Choudhary, The JARVIS infrastructure is all you need for materials
+   design, *Comput. Mater. Sci.* **259**, 114063 (2025).
+   [doi:10.1016/j.commatsci.2025.114063](https://doi.org/10.1016/j.commatsci.2025.114063)
+4. J. Lee, J. Ely, K. Zhang, A. Ajith, C. R. Campbell and K. Choudhary,
+   AGAPI-Agents: An Open-Access Agentic AI Platform for Accelerated
+   Materials Design on AtomGPT.org, *J. Phys. Chem. Lett.* **17**,
+   7221-7231 (2026).
+   [doi:10.1021/acs.jpclett.6c00837](https://doi.org/10.1021/acs.jpclett.6c00837)
+5. K. Choudhary, Domain Tools Make the Agent: Design Principles for
+   Scientific Tool Ecosystems from the AtomGPT.org Super App Store,
+   *ChemRxiv* (2026).
+   [doi:10.26434/chemrxiv.15014357/v2](https://doi.org/10.26434/chemrxiv.15014357/v2)
 
 ## License
 

@@ -1,6 +1,6 @@
 """Regression tests on small JARVIS-DFT calculations (Na and Al).
 
-Reference values are the FermiDB entries for the same calculations.
+Reference values are the FermisurfDB entries for the same calculations.
 """
 
 import json
