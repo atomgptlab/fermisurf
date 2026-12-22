@@ -15,6 +15,7 @@ energies in eV; velocities in m/s; band grids are periodic arrays with
 grid[i, j, k] = E(k = (i/n0, j/n1, k/n2)).
 """
 
+import gzip
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass
 
@@ -76,6 +77,7 @@ def _varray(el):
 def read_vasprun(path):
     """Parse the parts of vasprun.xml needed for Fermi surfaces.
 
+    ``path`` may be gzip-compressed (``.gz``).
     Returns (cell, kpoints, eigenvalues, efermi, info): kpoints (nk, 3)
     fractional (irreducible set as written by VASP), eigenvalues a list
     over spin channels of (nbands, nk) arrays in eV.
@@ -84,7 +86,8 @@ def read_vasprun(path):
     kpoints = lattice = frac = efermi = None
     eig = None
     depth_calc = 0
-    for ev, el in ET.iterparse(path, events=("start", "end")):
+    src = gzip.open(path, "rb") if str(path).endswith(".gz") else path
+    for ev, el in ET.iterparse(src, events=("start", "end")):
         tag = el.tag
         if ev == "start":
             if tag == "calculation":
@@ -144,6 +147,8 @@ def read_vasprun(path):
         "ispin": len(eig),
         "potcar": potcar,
     }
+    if src is not path:
+        src.close()
     return cell, kpoints, eig, efermi, info
 
 

@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fermisurf"
+version = "0.1.0"
+description = "First-principles Fermi surfaces and Fermi-surface descriptors (DOS, plasma energy, Fermi velocity, dHvA orbits, topology) from VASP or SlakoNet"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [
+    {name = "Seojun Kwon"},
+    {name = "Kamal Choudhary", email = "drkamal@jhu.edu"},
+]
+requires-python = ">=3.9"
+keywords = ["Fermi surface", "DFT", "VASP", "de Haas-van Alphen", "materials science", "BoltzTraP2"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Topic :: Scientific/Engineering :: Chemistry",
+]
+dependencies = [
+    "numpy",
+    "scipy",
+    "scikit-image",
+    "spglib",
+    "ase",
+    "BoltzTraP2",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+html = ["plotly"]
+jarvis = ["jarvis-tools"]
+slakonet = ["slakonet", "torch", "jarvis-tools", "plotly"]
+all = ["plotly", "jarvis-tools"]
+test = ["pytest"]
+
+[project.scripts]
+fermisurf = "fermisurf.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/atomgptlab/fermisurf"
+"Web app" = "https://atomgpt.org/fermisurf"
+Issues = "https://github.com/atomgptlab/fermisurf/issues"
+
+[tool.setuptools.packages.find]
+include = ["fermisurf*"]
+
+[tool.black]
+line-length = 79

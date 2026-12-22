@@ -43,6 +43,6 @@ The scripts expect sibling folders next to the directory that holds them:
 ```
 
 Requirements: BoltzTraP2, ase, jarvis-tools, scipy, scikit-image, spglib,
-matplotlib, plotly (see `../requirements.txt`). IFermi and pymatgen are no
+matplotlib, plotly (`pip install "fermisurf[all]"`). IFermi and pymatgen are no
 longer needed.
 Peak memory is about 4–6 GB per element with `--window 1.5`.

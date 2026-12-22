@@ -10,7 +10,7 @@ writes an interactive 3D plot with the high-symmetry points labelled.
         --interpolation-factor 8
 
 For per-band images and quantitative metrics (DOS, v_F, plasma energy,
-topology, dHvA orbits) see jarvis_hzdr/scripts/per_band_fermi.py.
+topology, dHvA orbits) see fermisurf.analysis (``fermisurf analyze``).
 """
 
 from __future__ import annotations
@@ -74,7 +74,7 @@ def write_html(fs, out=None, title=""):
     return fc.plot_html(out, sheets, fs["ws"], fs["labels"], title)
 
 
-def main():
+def main(argv=None):
     ap = argparse.ArgumentParser(description="VASP Fermi surface")
     ap.add_argument("--vasprun", default="vasprun.xml")
     ap.add_argument(
@@ -95,7 +95,7 @@ def main():
         help="use the reciprocal cell instead of the Wigner-Seitz BZ",
     )
     ap.add_argument("--out", default="fermi_surface.html")
-    args = ap.parse_args()
+    args = ap.parse_args(argv)
 
     fs = build_surface(
         args.vasprun,
