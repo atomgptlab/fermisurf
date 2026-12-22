@@ -1,4 +1,4 @@
-"""Fermi-surface toolkit without IFermi or pymatgen.
+"""Fermi-surface toolkit: vasprun parsing, interpolation, zone clipping.
 
 Dependencies: numpy, scipy, scikit-image, spglib, BoltzTraP2 (+ its ase),
 matplotlib; optional: plotly (HTML), jarvis-tools (k-point labels).

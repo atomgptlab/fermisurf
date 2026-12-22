@@ -6,7 +6,12 @@ behind **FermiDB**, a database of Fermi surfaces for about 40,000 metals
 from JARVIS-DFT, which can be explored at
 [atomgpt.org/fermisurf](https://atomgpt.org/fermisurf).
 
-For a `vasprun.xml` it
+![FermiDB Fermi surfaces](https://raw.githubusercontent.com/atomgptlab/fermisurf/main/docs/fermidb_gallery.png)
+
+*Fermi surfaces from FermiDB, computed with `fermisurf`. Each sheet is light
+on the side facing empty states and dark on the occupied side.*
+
+For a VASP `vasprun.xml`, or simply a JARVIS-DFT ID, it
 
 - Fourier-interpolates the bands near the Fermi level with
   [BoltzTraP2](https://gitlab.com/sousaw/BoltzTraP2),
@@ -21,13 +26,11 @@ For a `vasprun.xml` it
   pocket centers at labelled high-symmetry points),
 - writes per-band images and an interactive HTML view.
 
-No IFermi or pymatgen is needed.
-
 ## Install
 
 ```bash
 pip install fermisurf              # core: numpy scipy scikit-image spglib ase BoltzTraP2 matplotlib
-pip install "fermisurf[all]"       # + plotly (HTML views) and jarvis-tools (k-point labels)
+pip install "fermisurf[all]"       # + plotly (HTML views) and jarvis-tools (JARVIS IDs, k-point labels)
 pip install "fermisurf[slakonet]"  # + SlakoNet tight-binding route (torch)
 ```
 
@@ -43,33 +46,60 @@ pip install -e ".[all,test]"
 pytest
 ```
 
-## Quick start
+## Quick start: Fermi surface from a JARVIS ID
 
-Command line:
+Give a JARVIS-DFT ID; `fermisurf` downloads the `vasprun.xml` of its
+calculation from the JARVIS figshare archive and computes everything
+(needs `pip install "fermisurf[all]"`):
 
 ```bash
-fermisurf analyze vasprun.xml -o Al/        # metrics.json + per-band PNGs + HTML
-fermisurf analyze vasprun.xml -o Al/ --no-plots --no-dhva   # descriptors only, fast
-fermisurf plot vasprun.xml -o fs.html       # interactive Fermi surface
-fermisurf slakonet --jid JVASP-816 --nk 24 --out Al_fermi.html
+fermisurf jarvis JVASP-816 -o Al/
 ```
 
-Python:
+```
+JVASP-816: Al/JVASP-816_OPT-LOPTICS_vasprun.xml
+band 2: hole (topology) e=0.9770 area=24.878 ... N=0.3181/eV vF=0.758au dHvA={'[100]': 1, '[110]': 2, '[111]': 2}
+band 3: electron (topology) e=0.0249 area=4.750 ... N=0.0995/eV vF=0.496au dHvA={'[100]': 1, '[110]': 3, '[111]': 3}
+totals {"dos_EF_states_eV_atom": 0.4177, "gamma_band_mJ_mol_K2": 0.984, "plasma_eV": 12.19, ...}
+```
+
+The folder `Al/` then contains `metrics.json` (all descriptors, below), an
+image of every Fermi sheet, colored by band and by Fermi velocity, a
+combined image of all sheets, and an interactive HTML view
+(`all_JVASP-816.html`):
+
+![Al Fermi surface from fermisurf jarvis JVASP-816](https://raw.githubusercontent.com/atomgptlab/fermisurf/main/docs/al_JVASP-816.png)
+
+The same in Python:
 
 ```python
 from fermisurf import analyze
+from fermisurf.jarvis import fetch_vasprun
 
-m = analyze("vasprun.xml", out_dir="Al", label="Al")
+xml = fetch_vasprun("JVASP-816", "Al")       # Al, linear-optics run
+m = analyze(xml, out_dir="Al", label="Al")
 print(m["totals"])          # N(E_F), gamma_band, plasma energy, electron count
 for b in m["bands"]:        # one entry per Fermi sheet
     print(b["band"], b["type"], b["area_A2"], b["vF_mean_ms"])
-    print(b["dhva"])        # {"[100]": [{"F_T": ..., "mstar": ...}, ...], ...}
+    print(b["dhva"]["[100]"])   # [{"F_T": 64607, "mstar": -1.61, ...}, ...]
 ```
 
-`vasprun.xml` may be gzip-compressed. Any self-consistent or static run works;
-the irreducible k-points are enough, because the bands are
-Fourier-interpolated. Spin-polarized runs are treated channel by channel
-(`spin="both"`); use `spin="up"` for an `ISPIN=2` run of a non-magnetic metal.
+The optics run (OPT-LOPTICS) is used when available, else the
+self-consistent run (`--source DFT-SCF`). Raw files are published for a
+large part, but not all, of JARVIS-DFT.
+
+## Your own VASP calculation
+
+```bash
+fermisurf analyze vasprun.xml -o out/       # metrics.json + per-band PNGs + HTML
+fermisurf analyze vasprun.xml -o out/ --no-plots --no-dhva   # descriptors only, fast
+fermisurf plot vasprun.xml -o fs.html       # interactive Fermi surface only
+```
+
+`vasprun.xml` may be gzip-compressed. Any self-consistent or static run
+works; the irreducible k-points are enough, because the bands are
+Fourier-interpolated. By default (`--spin auto`) a spin-polarized run is
+treated channel by channel and a non-magnetic one with a single channel.
 
 ### Lower-level API
 
@@ -100,7 +130,7 @@ tri, vnorm = fc.ws_isosurface(grids[0][0], ef, cell.reciprocal, ws, vels[0][0])
 | `bands[].dhva` | T, m_e | extremal orbits per field direction |
 | `code_version` | | version that produced the file |
 
-## SlakoNet route
+## SlakoNet tight-binding route
 
 ```bash
 fermisurf slakonet --poscar POSCAR --nk 24 --out fs.html
@@ -110,7 +140,9 @@ fermisurf slakonet --jid JVASP-1002 --nk 24 --out fs.html
 `--nk` sets the Monkhorst-Pack grid per axis (20-30 is a good range),
 `--model PATH` selects a SlakoNet model, and `--device cuda` uses a GPU.
 
-![Aluminum Fermi surface](examples/Al_fermi_check.png)
+The SlakoNet route needs no DFT calculation: it samples the bands of a
+Slater-Koster tight-binding model on a full grid, so it is fast but less
+accurate than the VASP route.
 
 ## Repository
 
@@ -118,9 +150,10 @@ fermisurf slakonet --jid JVASP-1002 --nk 24 --out fs.html
 |---|---|
 | `fermisurf/core.py` | vasprun parser, BoltzTraP2 interpolation, Wigner-Seitz clipping, high-symmetry points, PNG/HTML plotting |
 | `fermisurf/analysis.py` | per-band descriptors, electron/hole rule, dHvA orbits, topology (the FermiDB workflow) |
+| `fermisurf/jarvis.py` | download JARVIS-DFT calculations by ID |
 | `fermisurf/cli.py` | `fermisurf` command |
 | `fermisurf/vasp_fermi.py`, `fermisurf/isosurface.py`, `fermisurf/slakonet_fermi.py` | interactive plots; SlakoNet route |
-| `examples/` | notebooks and a batch script |
+| `examples/`, `docs/` | notebooks, a batch script, README images |
 | `jarvis_hzdr/` | benchmark of the elemental metals against the HZDR Fermi Surface Explorer and experiment |
 | `tests/` | regression tests on Na and Al |
 

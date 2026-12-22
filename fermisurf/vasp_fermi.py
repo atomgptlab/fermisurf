@@ -1,4 +1,4 @@
-"""Fermi surface from a VASP calculation (no IFermi / pymatgen).
+"""Interactive Fermi surface from a VASP calculation.
 
 Reads the band energies from a vasprun.xml (any SCF or static run; the
 irreducible k-points are fine), Fourier-interpolates them with BoltzTraP2,

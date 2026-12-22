@@ -427,7 +427,7 @@ def analyze(
     out_dir=None,
     label=None,
     interpolation_factor=5.0,
-    spin="both",
+    spin="auto",
     window=1.5,
     plots=True,
     dhva_orbits=True,
@@ -441,8 +441,9 @@ def analyze(
     out_dir : if given, write ``metrics.json`` (and images if ``plots``).
     label : name used in file names (default: reduced formula).
     interpolation_factor : BoltzTraP2 star functions per irreducible k-point.
-    spin : ``"both"`` (spin channels separately, degeneracy 1 if the run is
-        spin-polarized) or ``"up"`` (spin-up channel only, degeneracy 2).
+    spin : ``"auto"`` (default: both channels, degeneracy 1, if the two
+        spin channels differ; else one channel, degeneracy 2), ``"both"``
+        or ``"up"`` (spin-up channel only, degeneracy 2).
     window : keep bands within this many eV of E_F.
     plots : write per-band PNG images and an interactive HTML view.
     dhva_orbits : compute dHvA extremal orbits (the slowest step).
@@ -453,8 +454,8 @@ def analyze(
     and ``totals``; the same content as ``metrics.json``.
     """
     log = print if verbose else (lambda *a, **k: None)
-    if spin not in ("both", "up"):
-        raise ValueError("spin must be 'both' or 'up'")
+    if spin not in ("auto", "both", "up"):
+        raise ValueError("spin must be 'auto', 'both' or 'up'")
     if out_dir is not None:
         out_dir = Path(out_dir)
         out_dir.mkdir(parents=True, exist_ok=True)
@@ -467,6 +468,9 @@ def analyze(
         label = formula
     # keep only bands within +-window of E_F (memory); lo = bands below
     lo, eig = fc.trim_bands(eig, ef, window)
+    if spin == "auto":  # one channel if the run is not spin-polarized
+        same = len(eig) == 2 and np.abs(eig[0] - eig[1]).max() < 0.01
+        spin = "up" if same or len(eig) == 1 else "both"
     if spin == "up":
         eig = eig[:1]
     grids, vels = fc.interpolate(cell, kpts, eig, interpolation_factor)

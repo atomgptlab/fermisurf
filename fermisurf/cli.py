@@ -1,5 +1,6 @@
 """Command-line interface: ``fermisurf <command> ...``.
 
+fermisurf jarvis JVASP-816 -o Al/          download a JARVIS-DFT run + analyze
 fermisurf analyze vasprun.xml -o out/      per-band descriptors + images
 fermisurf plot vasprun.xml -o fs.html      interactive Fermi surface
 fermisurf slakonet --jid JVASP-816         SlakoNet tight-binding surface
@@ -12,21 +13,15 @@ import sys
 from fermisurf import __version__
 
 
-def _analyze(argv):
-    ap = argparse.ArgumentParser(
-        prog="fermisurf analyze",
-        description="Per-band Fermi surfaces and descriptors (FermiDB "
-        "workflow) from a VASP vasprun.xml.",
-    )
-    ap.add_argument("vasprun", help="path to vasprun.xml")
+def _options(ap):
     ap.add_argument("-o", "--out-dir", default=".", help="output folder")
     ap.add_argument("--label", default=None, help="name used in file names")
     ap.add_argument("--interpolation-factor", type=float, default=5.0)
     ap.add_argument(
         "--spin",
-        choices=["both", "up"],
-        default="both",
-        help="up: spin-up channel only, degeneracy 2",
+        choices=["auto", "both", "up"],
+        default="auto",
+        help="auto: one channel unless the run is spin-polarized",
     )
     ap.add_argument(
         "--window",
@@ -37,11 +32,13 @@ def _analyze(argv):
     ap.add_argument("--no-plots", action="store_true")
     ap.add_argument("--no-dhva", action="store_true")
     ap.add_argument("-q", "--quiet", action="store_true")
-    a = ap.parse_args(argv)
+
+
+def _run(a, vasprun):
     from fermisurf.analysis import analyze
 
     out = analyze(
-        a.vasprun,
+        vasprun,
         out_dir=a.out_dir,
         label=a.label,
         interpolation_factor=a.interpolation_factor,
@@ -53,6 +50,50 @@ def _analyze(argv):
     )
     if a.quiet:
         print(json.dumps(out["totals"]))
+    return out
+
+
+def _analyze(argv):
+    ap = argparse.ArgumentParser(
+        prog="fermisurf analyze",
+        description="Per-band Fermi surfaces and descriptors (FermiDB "
+        "workflow) from a VASP vasprun.xml.",
+    )
+    ap.add_argument("vasprun", help="path to vasprun.xml (or .xml.gz)")
+    _options(ap)
+    a = ap.parse_args(argv)
+    _run(a, a.vasprun)
+
+
+def _jarvis(argv):
+    ap = argparse.ArgumentParser(
+        prog="fermisurf jarvis",
+        description="Download the vasprun.xml of a JARVIS-DFT calculation "
+        "and compute its Fermi surfaces and descriptors.",
+    )
+    ap.add_argument("jid", help="JARVIS ID, e.g. JVASP-816")
+    _options(ap)
+    ap.add_argument(
+        "--source",
+        choices=["OPT-LOPTICS", "DFT-SCF"],
+        default=None,
+        help="calculation to use (default: optics run, else SCF run)",
+    )
+    ap.add_argument(
+        "--store-dir",
+        default=None,
+        help="folder for the jarvis-tools raw-file index",
+    )
+    a = ap.parse_args(argv)
+    from fermisurf.jarvis import SOURCES, fetch_vasprun
+
+    sources = (a.source,) if a.source else SOURCES
+    xml = fetch_vasprun(a.jid, a.out_dir, sources, a.store_dir)
+    if not a.quiet:
+        print(f"{a.jid}: {xml}")
+    if a.label is None:
+        a.label = a.jid
+    _run(a, xml)
 
 
 def _plot(argv):
@@ -70,7 +111,12 @@ def _slakonet(argv):
     slakonet_fermi.main(argv)
 
 
-COMMANDS = {"analyze": _analyze, "plot": _plot, "slakonet": _slakonet}
+COMMANDS = {
+    "jarvis": _jarvis,
+    "analyze": _analyze,
+    "plot": _plot,
+    "slakonet": _slakonet,
+}
 
 
 def main(argv=None):
