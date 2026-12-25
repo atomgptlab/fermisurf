@@ -11,8 +11,12 @@ design [4, 5].
 
 ![FermisurfDB Fermi surfaces](https://raw.githubusercontent.com/atomgptlab/fermisurf/main/docs/fermidb_gallery.png)
 
-*Fermi surfaces from FermisurfDB, computed with `fermisurf`. Each sheet is light
-on the side facing empty states and dark on the occupied side.*
+*Fermi surfaces from FermisurfDB, computed with `fermisurf`: (a) elemental
+metals, (b) separate band sheets of Al and Pb, (c) candidate topological
+metals (spin-orbit spillage > 0.2) and (d) superconductor candidates
+(predicted Tc > 20 K), labelled by the topology class of their most connected
+sheet (pocket, tube, slab or network). Each sheet is light on the side facing
+empty states and dark on the occupied side.*
 
 For a VASP `vasprun.xml`, or simply a JARVIS-DFT ID, it
 
