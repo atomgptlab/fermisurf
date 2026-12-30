@@ -7,7 +7,9 @@ from the JARVIS-DFT database [1-3], which can be explored at
 [atomgpt.org/fermisurf](https://atomgpt.org/fermisurf). The Fermi-surface
 app is part of [AtomGPT.org](https://atomgpt.org), an open-access platform
 that hosts web apps, machine-learning models and AI agents for materials
-design [4, 5].
+design [4, 5]. The paper describing the code, the database and the
+machine-learning models is available as a preprint:
+[arXiv:2612.45395](https://arxiv.org/abs/2612.45395).
 
 ![FermisurfDB Fermi surfaces](https://raw.githubusercontent.com/atomgptlab/fermisurf/main/docs/fermidb_gallery.png)
 
@@ -168,8 +170,10 @@ accurate than the VASP route.
 
 If you use `fermisurf` or FermisurfDB, please cite:
 
-S. Kwon and K. Choudhary, *FermisurfDB: A Large-Scale Database of
-First-Principles Fermi Surfaces Benchmarked Against Experiment* (2026).
+S. Kwon and K. Choudhary, Fermisurf: A Large-Scale First-Principles
+Database, Open-Source Tools, and Machine-Learning Models for Fermi Surfaces,
+*arXiv*:2612.45395 (2026).
+[arXiv:2612.45395](https://arxiv.org/abs/2612.45395)
 
 and, for JARVIS-DFT and AtomGPT.org, the references below.
 
